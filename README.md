@@ -269,7 +269,7 @@ Every public repository I created and ship through GitHub Releases, not only the
 
 <!-- releases:start -->
 
-<a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: latest release v3.0.1, 2026-11-28 (UTC)"></a>
+<a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: latest release v3.1.1, 2026-11-29 (UTC)"></a>
 <a href="https://github.com/deuxdoom/ChzzkDownloader/releases/latest"><img src="assets/generated/releases/chzzk-downloader.svg" width="276" alt="ChzzkDownloader: latest release v1.0.10, 2026-11-26 (UTC)"></a>
 <a href="https://github.com/deuxdoom/APEXGIFMAKER/releases/latest"><img src="assets/generated/releases/apexgifmaker.svg" width="276" alt="APEX GIF MAKER: latest release v3.2.0, 2026-11-18 (UTC)"></a>
 <a href="https://github.com/deuxdoom/Shadowplay-Notifier/releases/latest"><img src="assets/generated/releases/shadowplay-notifier.svg" width="276" alt="ShadowPlay Notifier: latest release v2.7.4, 2026-11-18 (UTC)"></a>
