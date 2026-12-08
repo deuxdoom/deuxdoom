@@ -269,9 +269,9 @@ Every public repository I created and ship through GitHub Releases, not only the
 
 <!-- releases:start -->
 
+<a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: latest release v3.1.8, 2026-12-08 (UTC)"></a>
 <a href="https://github.com/deuxdoom/TVerDownloader/releases/latest"><img src="assets/generated/releases/tver-downloader.svg" width="276" alt="TVer Downloader: latest release v4.5.5, 2026-12-08 (UTC)"></a>
 <a href="https://github.com/deuxdoom/Shadowplay-Notifier/releases/latest"><img src="assets/generated/releases/shadowplay-notifier.svg" width="276" alt="ShadowPlay Notifier: latest release v2.7.5, 2026-12-07 (UTC)"></a>
-<a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: latest release v3.1.7, 2026-12-06 (UTC)"></a>
 <a href="https://github.com/deuxdoom/ChzzkDownloader/releases/latest"><img src="assets/generated/releases/chzzk-downloader.svg" width="276" alt="ChzzkDownloader: latest release v1.0.11, 2026-12-04 (UTC)"></a>
 <a href="https://github.com/deuxdoom/PARANORMASIGHT-KR-Patch/releases/latest"><img src="assets/generated/releases/paranormasight-kr-patch.svg" width="276" alt="PARANORMASIGHT-KR-Patch: latest release file23-v1.0.1, 2026-11-29 (UTC)"></a>
 <a href="https://github.com/deuxdoom/APEXGIFMAKER/releases/latest"><img src="assets/generated/releases/apexgifmaker.svg" width="276" alt="APEX GIF MAKER: latest release v3.2.0, 2026-11-18 (UTC)"></a>
