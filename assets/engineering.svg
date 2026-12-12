@@ -1,50 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="428" viewBox="0 0 760 428" role="img" aria-labelledby="title">
-  <title id="title">Engineering in practice: native C++20 controller measurements, local Vulkan image processing and verified desktop updates with recovery.</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111B32"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#263451" stroke-opacity=".2"/></pattern>
-    <clipPath id="frame"><rect x="1" y="1" width="758" height="426" rx="20"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)"><rect width="760" height="428" fill="url(#bg)"/><rect width="760" height="428" fill="url(#grid)"/></g>
-  <rect x=".75" y=".75" width="758.5" height="426.5" rx="20" fill="none" stroke="#263451" stroke-width="1.5"/>
-  <text x="28" y="37" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#65D6E6" letter-spacing="1.7">ENGINEERING IN PRACTICE</text>
-  <text x="28" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" fill="#F0F4FA" >Built into the software.</text>
-  <text x="28" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#7D8FB3" >Selected decisions from shipped apps.</text>
-  <rect x="28" y="128" width="228" height="252" rx="13" fill="#121B33" stroke="#293957"/>
-  <rect x="29" y="146" width="3" height="29" rx="1.5" fill="#5B9DF5"/>
-  <text x="46" y="158" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#5B9DF5" letter-spacing="0.7">PRECISION</text>
-  <g transform="translate(202,174)" fill="none" stroke="#5B9DF5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".65"><path d="M0 16h8l4-9 7 18 5-9h12"/></g>
-  <text x="46" y="206" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="28" font-weight="700" fill="#F0F4FA" >C++20</text>
-  <text x="46" y="237" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F4FA" >Native input</text>
-  <text x="46" y="258" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F4FA" >measurement</text>
-  <text x="46" y="287" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#B9C8DF" >Dedicated timing thread</text>
-  <text x="46" y="308" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#B9C8DF" >XInput / raw HID / SDL3</text>
-  <text x="46" y="329" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#B9C8DF" >Polling rate, intervals, jitter</text>
-  <path d="M46 345H238" stroke="#293957"/>
-  <text x="46" y="365" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#5B9DF5" >05 / GamePadTester</text>
-  <rect x="266" y="128" width="228" height="252" rx="13" fill="#121B33" stroke="#293957"/>
-  <rect x="267" y="146" width="3" height="29" rx="1.5" fill="#00C8FF"/>
-  <text x="284" y="158" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#00C8FF" letter-spacing="0.7">LOCAL PROCESSING</text>
-  <g transform="translate(440,174)" fill="none" stroke="#00C8FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".65"><rect x="3" y="3" width="28" height="28" rx="4"/><path d="M8 24l7-8 6 6 4-5 6 7"/><circle cx="23" cy="11" r="2"/></g>
-  <text x="284" y="206" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="28" font-weight="700" fill="#F0F4FA" >VULKAN</text>
-  <text x="284" y="237" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F4FA" >Images stay</text>
-  <text x="284" y="258" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F4FA" >on your PC</text>
-  <text x="284" y="287" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#B9C8DF" >GPU capability checked</text>
-  <text x="284" y="308" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#B9C8DF" >Real-ESRGAN, 2x / 4x / 8x</text>
-  <text x="284" y="329" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#B9C8DF" >Compare before saving</text>
-  <path d="M284 345H476" stroke="#293957"/>
-  <text x="284" y="365" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#00C8FF" >03 / PICVIUM</text>
-  <rect x="504" y="128" width="228" height="252" rx="13" fill="#121B33" stroke="#293957"/>
-  <rect x="505" y="146" width="3" height="29" rx="1.5" fill="#47C9A2"/>
-  <text x="522" y="158" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#47C9A2" letter-spacing="0.7">RELIABLE DELIVERY</text>
-  <g transform="translate(678,174)" fill="none" stroke="#47C9A2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".65"><path d="M18 1l14 6v10c0 8-14 16-14 16S4 25 4 17V7z"/><path d="M11 16l5 5 10-11"/></g>
-  <text x="522" y="206" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="28" font-weight="700" fill="#F0F4FA" >SHA-256</text>
-  <text x="522" y="237" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F4FA" >Verify before</text>
-  <text x="522" y="258" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F4FA" >replacing the app</text>
-  <text x="522" y="287" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#B9C8DF" >Release asset integrity</text>
-  <text x="522" y="308" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#B9C8DF" >User settings preserved</text>
-  <text x="522" y="329" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#B9C8DF" >Restore on update failure</text>
-  <path d="M522 345H714" stroke="#293957"/>
-  <text x="522" y="365" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#47C9A2" >07 / ShadowPlay Notifier</text>
-  <text x="28" y="407" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10" font-weight="400" fill="#7D8FB3" letter-spacing="1">PROJECT DETAILS LINKED BELOW</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="244" viewBox="0 0 846 244" role="img" id="still" aria-labelledby="title">
+  <title id="title">Repeated frames and generated frames</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .scan { animation:play 4.9s steps(7,end) infinite }
+    }
+    @keyframes play { to { transform:translateX(635px) } }
+    @media (prefers-reduced-motion:reduce) { .scan { display:none } }
+    svg:target .scan, svg:target .path { display:none }
+    svg:target * { animation:none !important }
+  </style>
+  <rect x=".75" y=".75" width="844.5" height="242.5" rx="16" fill="#0D182B" stroke="#2B435D" stroke-width="1.5"/>
+  <text x="26" y="31" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="15" fill="#FFAA78" font-weight="700">04   /   FrameDoubler</text>
+  <text x="26" y="79" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="16" fill="#F2F8FF" font-weight="700">60 Hz capture</text>
+  <text x="26" y="100" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="13" fill="#B5C8DC">Frames repeat in pairs</text>
+  <rect x="194" y="55" rx="6" width="81.7143" height="58" fill="#14233A" stroke="#304763"/>
+  <path d="M200 84h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="204" cy="84" r="7" fill="#F2F8FF"/>
+  <rect x="284.714" y="55" rx="6" width="81.7143" height="58" fill="#1C2E47" stroke="#395272"/>
+  <path d="M290.714 84h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="294.714" cy="84" r="7" fill="#79BDFF"/>
+  <rect x="375.429" y="55" rx="6" width="81.7143" height="58" fill="#14233A" stroke="#304763"/>
+  <path d="M381.429 84h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="406" cy="84" r="7" fill="#F2F8FF"/>
+  <rect x="466.143" y="55" rx="6" width="81.7143" height="58" fill="#1C2E47" stroke="#395272"/>
+  <path d="M472.143 84h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="496.714" cy="84" r="7" fill="#79BDFF"/>
+  <rect x="556.857" y="55" rx="6" width="81.7143" height="58" fill="#14233A" stroke="#304763"/>
+  <path d="M562.857 84h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="608" cy="84" r="7" fill="#F2F8FF"/>
+  <rect x="647.571" y="55" rx="6" width="81.7143" height="58" fill="#1C2E47" stroke="#395272"/>
+  <path d="M653.571 84h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="698.714" cy="84" r="7" fill="#79BDFF"/>
+  <rect x="738.286" y="55" rx="6" width="81.7143" height="58" fill="#14233A" stroke="#304763"/>
+  <path d="M744.286 84h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="810" cy="84" r="7" fill="#F2F8FF"/>
+  <g class="scan"><rect x="194" y="55" width="81.7143" height="58" rx="6" fill="none" stroke="#79BDFF" stroke-width="2.5"/></g>
+  <text x="26" y="157" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="16" fill="#F2F8FF" font-weight="700">2× generation</text>
+  <text x="26" y="178" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="13" fill="#B5C8DC">New frames in between</text>
+  <rect x="194" y="133" rx="6" width="81.7143" height="58" fill="#14233A" stroke="#304763"/>
+  <path d="M200 162h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="204" cy="162" r="7" fill="#F2F8FF"/>
+  <rect x="284.714" y="133" rx="6" width="81.7143" height="58" fill="#113533" stroke="#2A6964"/>
+  <path d="M290.714 162h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="305" cy="162" r="7" fill="#6BEBCE"/>
+  <rect x="375.429" y="133" rx="6" width="81.7143" height="58" fill="#14233A" stroke="#304763"/>
+  <path d="M381.429 162h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="406" cy="162" r="7" fill="#F2F8FF"/>
+  <rect x="466.143" y="133" rx="6" width="81.7143" height="58" fill="#113533" stroke="#2A6964"/>
+  <path d="M472.143 162h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="507" cy="162" r="7" fill="#6BEBCE"/>
+  <rect x="556.857" y="133" rx="6" width="81.7143" height="58" fill="#14233A" stroke="#304763"/>
+  <path d="M562.857 162h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="608" cy="162" r="7" fill="#F2F8FF"/>
+  <rect x="647.571" y="133" rx="6" width="81.7143" height="58" fill="#113533" stroke="#2A6964"/>
+  <path d="M653.571 162h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="709" cy="162" r="7" fill="#6BEBCE"/>
+  <rect x="738.286" y="133" rx="6" width="81.7143" height="58" fill="#14233A" stroke="#304763"/>
+  <path d="M744.286 162h69.7143" stroke="#A1CDED" opacity=".3" stroke-dasharray="2 3"/>
+  <circle cx="810" cy="162" r="7" fill="#F2F8FF"/>
+  <g class="scan"><rect x="194" y="133" width="81.7143" height="58" rx="6" fill="none" stroke="#6BEBCE" stroke-width="2.5"/></g>
+  <circle cx="31" cy="217" r="4" fill="#F2F8FF"/>
+  <text x="43" y="222" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="14" fill="#B5C8DC">Original</text>
+  <circle cx="190" cy="217" r="4" fill="#79BDFF"/>
+  <text x="202" y="222" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="14" fill="#B5C8DC">Repeated</text>
+  <circle cx="349" cy="217" r="4" fill="#6BEBCE"/>
+  <text x="361" y="222" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="14" fill="#B5C8DC">Generated</text>
 </svg>

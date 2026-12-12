@@ -1,92 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-label="Release insights: 138 releases across 8 apps, 8,416 release downloads, data as of 2026-12-12 UTC">
-  <title>Release insights: 138 releases across 8 apps, 8,416 release downloads, data as of 2026-12-12 UTC</title>
-  <rect x=".75" y=".75" width="758.5" height="518.5" rx="18" fill="#0B1020" stroke="#263451" stroke-width="1.5"/>
-  <rect x="32" y="31" width="9" height="9" fill="#65D6E6"/>
-  <text x="50" y="40" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="3" fill="#65D6E6">RELEASE INSIGHTS</text>
-  <text x="728" y="40" text-anchor="end" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3" data-as-of="2026-12-12">Data as of 2026-12-12 UTC</text>
-  <rect x="32.0" y="62" width="165.0" height="104" rx="12" fill="#121B33" stroke="#22304D"/>
-  <text x="48.0" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#F0F4FA">138</text>
-  <text x="48.0" y="133" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#B9C8DF" textLength="137" lengthAdjust="spacingAndGlyphs">Releases published</text>
-  <text x="48.0" y="153" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7D8FB3">across 8 apps</text>
-  <rect x="209.0" y="62" width="165.0" height="104" rx="12" fill="#121B33" stroke="#22304D"/>
-  <text x="225.0" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#F0F4FA">8.4k</text>
-  <text x="225.0" y="133" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#B9C8DF" textLength="137" lengthAdjust="spacingAndGlyphs">Release downloads</text>
-  <text x="225.0" y="153" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7D8FB3" textLength="137" lengthAdjust="spacingAndGlyphs">GitHub Release assets</text>
-  <rect x="386.0" y="62" width="165.0" height="104" rx="12" fill="#121B33" stroke="#22304D"/>
-  <text x="402.0" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#F0F4FA">Feb 2013</text>
-  <text x="402.0" y="133" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#B9C8DF">Shipping since</text>
-  <text x="402.0" y="153" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7D8FB3" textLength="137" lengthAdjust="spacingAndGlyphs">first public release</text>
-  <rect x="563.0" y="62" width="165.0" height="104" rx="12" fill="#121B33" stroke="#22304D"/>
-  <text x="579.0" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#F0F4FA">Dec 12</text>
-  <text x="579.0" y="133" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#B9C8DF">Latest release</text>
-  <text x="579.0" y="153" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7D8FB3" textLength="137" lengthAdjust="spacingAndGlyphs">FrameDoubler v3.2.1</text>
-  <text x="32" y="210" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#F0F4FA">Releases per month</text>
-  <text x="728" y="210" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7D8FB3">last 12 months · stacked by project</text>
-  <path d="M64 380.0H728" stroke="#1E2A45" stroke-width="1"/>
-  <text x="54" y="384.0" text-anchor="end" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">0</text>
-  <path d="M64 308.0H728" stroke="#1E2A45" stroke-width="1"/>
-  <text x="54" y="312.0" text-anchor="end" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">15</text>
-  <path d="M64 236.0H728" stroke="#1E2A45" stroke-width="1"/>
-  <text x="54" y="240.0" text-anchor="end" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">30</text>
-  <rect x="76.7" y="375.2" width="30.0" height="4.8" fill="#65D6E6"/>
-  <text x="91.7" y="368.2" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B9C8DF">1</text>
-  <text x="91.7" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Jan</text>
-  <text x="91.7" y="415" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#5D6F93">2026</text>
-  <text x="147.0" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Feb</text>
-  <text x="202.3" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Mar</text>
-  <text x="257.7" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Apr</text>
-  <text x="313.0" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">May</text>
-  <text x="368.3" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Jun</text>
-  <text x="423.7" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Jul</text>
-  <rect x="464.0" y="341.6" width="30.0" height="38.4" fill="#65D6E6"/>
-  <rect x="464.0" y="317.6" width="30.0" height="24.0" fill="#F59E5B"/>
-  <text x="479.0" y="310.6" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B9C8DF">13</text>
-  <text x="479.0" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Aug</text>
-  <rect x="519.3" y="346.4" width="30.0" height="33.6" fill="#65D6E6"/>
-  <rect x="519.3" y="288.8" width="30.0" height="57.6" fill="#F2626B"/>
-  <rect x="519.3" y="236.0" width="30.0" height="52.8" fill="#F59E5B"/>
-  <text x="534.3" y="229.0" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B9C8DF">30</text>
-  <text x="534.3" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Sep</text>
-  <rect x="574.7" y="365.6" width="30.0" height="14.4" fill="#65D6E6"/>
-  <rect x="574.7" y="336.8" width="30.0" height="28.8" fill="#47C9A2"/>
-  <rect x="574.7" y="312.8" width="30.0" height="24.0" fill="#00C8FF"/>
-  <rect x="574.7" y="293.6" width="30.0" height="19.2" fill="#5B9DF5"/>
-  <rect x="574.7" y="284.0" width="30.0" height="9.6" fill="#F2626B"/>
-  <rect x="574.7" y="274.4" width="30.0" height="9.6" fill="#F59E5B"/>
-  <text x="589.7" y="267.4" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B9C8DF">22</text>
-  <text x="589.7" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Oct</text>
-  <rect x="630.0" y="375.2" width="30.0" height="4.8" fill="#65D6E6"/>
-  <rect x="630.0" y="351.2" width="30.0" height="24.0" fill="#47C9A2"/>
-  <rect x="630.0" y="346.4" width="30.0" height="4.8" fill="#00C8FF"/>
-  <rect x="630.0" y="279.2" width="30.0" height="67.2" fill="#FF6B3D"/>
-  <rect x="630.0" y="274.4" width="30.0" height="4.8" fill="#5B9DF5"/>
-  <rect x="630.0" y="264.8" width="30.0" height="9.6" fill="#A78BFA"/>
-  <rect x="630.0" y="255.2" width="30.0" height="9.6" fill="#F2626B"/>
-  <rect x="630.0" y="250.4" width="30.0" height="4.8" fill="#F59E5B"/>
-  <text x="645.0" y="243.4" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B9C8DF">27</text>
-  <text x="645.0" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Nov</text>
-  <rect x="685.3" y="375.2" width="30.0" height="4.8" fill="#65D6E6"/>
-  <rect x="685.3" y="370.4" width="30.0" height="4.8" fill="#47C9A2"/>
-  <rect x="685.3" y="332.0" width="30.0" height="38.4" fill="#FF6B3D"/>
-  <rect x="685.3" y="327.2" width="30.0" height="4.8" fill="#F2626B"/>
-  <rect x="685.3" y="322.4" width="30.0" height="4.8" fill="#F59E5B"/>
-  <text x="700.3" y="315.4" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B9C8DF">12</text>
-  <text x="700.3" y="400" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8FB3">Dec</text>
-  <rect x="32.0" y="434" width="10" height="10" rx="2" fill="#65D6E6"/>
-  <text x="50.0" y="444" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#B9C8DF"><tspan font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" fill="#7D8FB3">01</tspan> TVer Downloader</text>
-  <rect x="206.0" y="434" width="10" height="10" rx="2" fill="#47C9A2"/>
-  <text x="224.0" y="444" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#B9C8DF"><tspan font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" fill="#7D8FB3">02</tspan> ChzzkDownloader</text>
-  <rect x="380.0" y="434" width="10" height="10" rx="2" fill="#00C8FF"/>
-  <text x="398.0" y="444" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#B9C8DF"><tspan font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" fill="#7D8FB3">03</tspan> PICVIUM</text>
-  <rect x="554.0" y="434" width="10" height="10" rx="2" fill="#FF6B3D"/>
-  <text x="572.0" y="444" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#B9C8DF"><tspan font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" fill="#7D8FB3">04</tspan> FrameDoubler</text>
-  <rect x="32.0" y="458" width="10" height="10" rx="2" fill="#5B9DF5"/>
-  <text x="50.0" y="468" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#B9C8DF"><tspan font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" fill="#7D8FB3">05</tspan> GamePadTester</text>
-  <rect x="206.0" y="458" width="10" height="10" rx="2" fill="#A78BFA"/>
-  <text x="224.0" y="468" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#B9C8DF"><tspan font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" fill="#7D8FB3">06</tspan> SteamSlice</text>
-  <rect x="380.0" y="458" width="10" height="10" rx="2" fill="#F2626B"/>
-  <text x="398.0" y="468" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#B9C8DF" textLength="144" lengthAdjust="spacingAndGlyphs"><tspan font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" fill="#7D8FB3">07</tspan> ShadowPlay Notifier</text>
-  <rect x="554.0" y="458" width="10" height="10" rx="2" fill="#F59E5B"/>
-  <text x="572.0" y="468" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#B9C8DF" textLength="144" lengthAdjust="spacingAndGlyphs"><tspan font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" fill="#7D8FB3">08</tspan> AI Agents Usage Monitor</text>
-  <text x="32" y="498" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#5D6F93">Source: public GitHub REST API · drafts excluded · refreshed by GitHub Actions</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="506" viewBox="0 0 846 506" role="img" id="still" aria-label="140 releases across 8 apps, 8,463 asset downloads as of 2026-12-12 UTC" data-as-of="2026-12-12">
+  <title>140 releases across 8 apps, 8,463 asset downloads as of 2026-12-12 UTC</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .bar { transform-origin:0 302px; animation:grow .65s ease-out backwards }
+    }
+    @keyframes grow { from { transform:scaleY(.25); opacity:.5 } }
+    svg:target * { animation:none !important }
+  </style>
+  <rect x=".75" y=".75" width="844.5" height="504.5" rx="16" fill="#0D182B" stroke="#263A54" stroke-width="1.5"/>
+  <text x="30" y="31" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#72EAD6" font-weight="700">RELEASE ACTIVITY</text>
+  <text x="816" y="31" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="end">2026-12-12 UTC</text>
+  <text x="30" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">140</text>
+  <text x="30" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#A6BBD1" font-weight="400">Releases</text>
+  <path d="M282 51v46" stroke="#304661"/>
+  <text x="292" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">8,463</text>
+  <text x="292" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#A6BBD1" font-weight="400">Downloads</text>
+  <path d="M544 51v46" stroke="#304661"/>
+  <text x="554" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">Feb 2013</text>
+  <text x="554" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#A6BBD1" font-weight="400">First release</text>
+  <path d="M30 114H816" stroke="#283D57"/>
+  <text x="30" y="139" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#F2F7FF" font-weight="600">Monthly releases</text>
+  <text x="816" y="139" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="end">Jan 2026 – Dec 2026</text>
+  <path d="M30 302.00H816" stroke="#233753"/>
+  <path d="M30 257.00H816" stroke="#233753"/>
+  <path d="M30 212.00H816" stroke="#233753"/>
+  <path d="M30 167.00H816" stroke="#233753"/>
+  <g class="bar" style="animation-delay:0ms">
+  <rect x="44.08" y="297.50" width="37.33" height="4.50" fill="#65D6E6"/>
+  </g>
+  <text x="62.75" y="292" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#F2F7FF" font-weight="600" text-anchor="middle">1</text>
+  <text x="62.75" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Jan</text>
+  <g class="bar" style="animation-delay:45ms">
+  </g>
+  <text x="128.25" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Feb</text>
+  <g class="bar" style="animation-delay:90ms">
+  </g>
+  <text x="193.75" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Mar</text>
+  <g class="bar" style="animation-delay:135ms">
+  </g>
+  <text x="259.25" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Apr</text>
+  <g class="bar" style="animation-delay:180ms">
+  </g>
+  <text x="324.75" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">May</text>
+  <g class="bar" style="animation-delay:225ms">
+  </g>
+  <text x="390.25" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Jun</text>
+  <g class="bar" style="animation-delay:270ms">
+  </g>
+  <text x="455.75" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Jul</text>
+  <g class="bar" style="animation-delay:315ms">
+  <rect x="502.58" y="266.00" width="37.33" height="36.00" fill="#65D6E6"/>
+  <rect x="502.58" y="243.50" width="37.33" height="22.50" fill="#F59E5B"/>
+  </g>
+  <text x="521.25" y="238" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#F2F7FF" font-weight="600" text-anchor="middle">13</text>
+  <text x="521.25" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Aug</text>
+  <g class="bar" style="animation-delay:360ms">
+  <rect x="568.08" y="270.50" width="37.33" height="31.50" fill="#65D6E6"/>
+  <rect x="568.08" y="216.50" width="37.33" height="54.00" fill="#F2626B"/>
+  <rect x="568.08" y="167.00" width="37.33" height="49.50" fill="#F59E5B"/>
+  </g>
+  <text x="586.75" y="161" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#F2F7FF" font-weight="600" text-anchor="middle">30</text>
+  <text x="586.75" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Sep</text>
+  <g class="bar" style="animation-delay:405ms">
+  <rect x="633.58" y="288.50" width="37.33" height="13.50" fill="#65D6E6"/>
+  <rect x="633.58" y="261.50" width="37.33" height="27.00" fill="#47C9A2"/>
+  <rect x="633.58" y="239.00" width="37.33" height="22.50" fill="#00C8FF"/>
+  <rect x="633.58" y="221.00" width="37.33" height="18.00" fill="#5B9DF5"/>
+  <rect x="633.58" y="212.00" width="37.33" height="9.00" fill="#F2626B"/>
+  <rect x="633.58" y="203.00" width="37.33" height="9.00" fill="#F59E5B"/>
+  </g>
+  <text x="652.25" y="197" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#F2F7FF" font-weight="600" text-anchor="middle">22</text>
+  <text x="652.25" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Oct</text>
+  <g class="bar" style="animation-delay:450ms">
+  <rect x="699.08" y="297.50" width="37.33" height="4.50" fill="#65D6E6"/>
+  <rect x="699.08" y="275.00" width="37.33" height="22.50" fill="#47C9A2"/>
+  <rect x="699.08" y="270.50" width="37.33" height="4.50" fill="#00C8FF"/>
+  <rect x="699.08" y="207.50" width="37.33" height="63.00" fill="#FF6B3D"/>
+  <rect x="699.08" y="203.00" width="37.33" height="4.50" fill="#5B9DF5"/>
+  <rect x="699.08" y="194.00" width="37.33" height="9.00" fill="#A78BFA"/>
+  <rect x="699.08" y="185.00" width="37.33" height="9.00" fill="#F2626B"/>
+  <rect x="699.08" y="180.50" width="37.33" height="4.50" fill="#F59E5B"/>
+  </g>
+  <text x="717.75" y="174" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#F2F7FF" font-weight="600" text-anchor="middle">27</text>
+  <text x="717.75" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Nov</text>
+  <g class="bar" style="animation-delay:495ms">
+  <rect x="764.58" y="297.50" width="37.33" height="4.50" fill="#65D6E6"/>
+  <rect x="764.58" y="293.00" width="37.33" height="4.50" fill="#47C9A2"/>
+  <rect x="764.58" y="248.00" width="37.33" height="45.00" fill="#FF6B3D"/>
+  <rect x="764.58" y="243.50" width="37.33" height="4.50" fill="#F2626B"/>
+  <rect x="764.58" y="239.00" width="37.33" height="4.50" fill="#F59E5B"/>
+  </g>
+  <text x="783.25" y="233" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#F2F7FF" font-weight="600" text-anchor="middle">14</text>
+  <text x="783.25" y="321" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="middle">Dec</text>
+  <text x="30" y="361" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#F2F7FF" font-weight="600">Release asset downloads by project</text>
+  <text x="816" y="361" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="end">All published releases</text>
+  <path d="M30 375H402" stroke="#223650"/>
+  <rect x="30" y="385" width="9" height="9" rx="2" fill="#65D6E6"/>
+  <text x="48" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#65D6E6" font-weight="600">01</text>
+  <text x="75" y="394" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">TVer Downloader</text>
+  <text x="402" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">5,223</text>
+  <path d="M444 375H816" stroke="#223650"/>
+  <rect x="444" y="385" width="9" height="9" rx="2" fill="#47C9A2"/>
+  <text x="462" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#47C9A2" font-weight="600">02</text>
+  <text x="489" y="394" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">ChzzkDownloader</text>
+  <text x="816" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">1,751</text>
+  <path d="M30 404H402" stroke="#223650"/>
+  <rect x="30" y="414" width="9" height="9" rx="2" fill="#00C8FF"/>
+  <text x="48" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#00C8FF" font-weight="600">03</text>
+  <text x="75" y="423" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">PICVIUM</text>
+  <text x="402" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">74</text>
+  <path d="M444 404H816" stroke="#223650"/>
+  <rect x="444" y="414" width="9" height="9" rx="2" fill="#FF6B3D"/>
+  <text x="462" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#FF6B3D" font-weight="600">04</text>
+  <text x="489" y="423" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">FrameDoubler</text>
+  <text x="816" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">664</text>
+  <path d="M30 433H402" stroke="#223650"/>
+  <rect x="30" y="443" width="9" height="9" rx="2" fill="#5B9DF5"/>
+  <text x="48" y="452" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#5B9DF5" font-weight="600">05</text>
+  <text x="75" y="452" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">GamePadTester</text>
+  <text x="402" y="452" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">456</text>
+  <path d="M444 433H816" stroke="#223650"/>
+  <rect x="444" y="443" width="9" height="9" rx="2" fill="#A78BFA"/>
+  <text x="462" y="452" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A78BFA" font-weight="600">06</text>
+  <text x="489" y="452" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">SteamSlice</text>
+  <text x="816" y="452" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">10</text>
+  <path d="M30 462H402" stroke="#223650"/>
+  <rect x="30" y="472" width="9" height="9" rx="2" fill="#F2626B"/>
+  <text x="48" y="481" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2626B" font-weight="600">07</text>
+  <text x="75" y="481" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">ShadowPlay Notifier</text>
+  <text x="402" y="481" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">54</text>
+  <path d="M444 462H816" stroke="#223650"/>
+  <rect x="444" y="472" width="9" height="9" rx="2" fill="#F59E5B"/>
+  <text x="462" y="481" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F59E5B" font-weight="600">08</text>
+  <text x="489" y="481" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">AI Agents Usage Monitor</text>
+  <text x="816" y="481" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">231</text>
 </svg>

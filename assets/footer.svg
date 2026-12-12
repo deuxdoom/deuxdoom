@@ -1,38 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="footer-title">
-  <title id="footer-title">DEUXDOOM — Practical software. Thoughtful engineering.</title>
-  <style>
-    .pulse { animation: pulse 4.8s ease-in-out infinite; }
-    @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-  </style>
-  <defs>
-    <clipPath id="f-frame"><rect width="1200" height="132" rx="20"/></clipPath>
-    <linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0F1832"/>
-      <stop offset=".5" stop-color="#0B1020"/>
-      <stop offset="1" stop-color="#0F1832"/>
-    </linearGradient>
-    <linearGradient id="f-rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#65D6E6" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#65D6E6"/>
-      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="f-grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#263451" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <g clip-path="url(#f-frame)">
-    <rect width="1200" height="132" fill="url(#f-bg)"/>
-    <rect width="1200" height="132" fill="url(#f-grid)" opacity=".35"/>
-    <rect x="300" y="0" width="600" height="2" fill="url(#f-rule)"/>
-    <g fill="none" stroke="#2E3F63" stroke-width="1.2">
-      <path d="M120 66H420"/>
-      <path d="M780 66H1080"/>
-    </g>
-    <circle class="pulse" cx="420" cy="66" r="4" fill="#0B1020" stroke="#65D6E6" stroke-width="1.6"/>
-    <circle class="pulse" cx="780" cy="66" r="4" fill="#0B1020" stroke="#A78BFA" stroke-width="1.6" style="animation-delay: 2.4s"/>
-    <text x="600" y="64" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="9" fill="#F0F4FA">DEUXDOOM</text>
-    <text x="600" y="94" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="1.5" fill="#B9C8DF">Practical software. Thoughtful engineering.</text>
-  </g>
-  <rect x=".75" y=".75" width="1198.5" height="130.5" rx="19.5" fill="none" stroke="#263451" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="66" viewBox="0 0 900 66" role="img" aria-label="DEUXDOOM">
+  <rect width="900" height="66" rx="13" fill="#0D1729"/>
+  <path d="M0 33H314M586 33H900" stroke="#294064"/>
+  <circle cx="314" cy="33" r="3" fill="#52D4FD"/><circle cx="586" cy="33" r="3" fill="#68E6C9"/>
+  <g transform="translate(349 24) scale(1)"><path fill="#5285FF" d="M0 18L8 0H15L7 18Z"/><path fill="#42C3FF" d="M11 18L19 0H26L18 18Z"/><path fill="#63F5D4" d="M22 18L30 0H37L29 18Z"/></g>
+  <g transform="translate(400 23) scale(0.22370)" fill="#F4F9FF" fill-rule="evenodd"><path transform="translate(0)" d="M0 0H31C58 0 74 15 74 44S58 88 31 88H0ZM19 17V71H30C47 71 54 62 54 44S47 17 30 17Z"/><path transform="translate(83)" d="M0 0H63L57 17H19V35H55V52H19V71H63V88H0Z"/><path transform="translate(155)" d="M0 0H19V53Q19 72 36.5 72T54 53V0H73V54Q73 90 36.5 90T0 54Z"/><path transform="translate(237)" d="M0 0H22L39 28L56 0H78L50 43L78 88H56L39 59L22 88H0L28 43Z"/><path transform="translate(324)" d="M0 0H31C58 0 74 15 74 44S58 88 31 88H0ZM19 17V71H30C47 71 54 62 54 44S47 17 30 17Z"/><path transform="translate(407)" d="M39.5 -2C65 -2 79 16 79 44S65 90 39.5 90S0 72 0 44S14 -2 39.5 -2ZM39.5 15C26 15 20 25 20 44S26 73 39.5 73S59 63 59 44S53 15 39.5 15Z"/><path transform="translate(495)" d="M39.5 -2C65 -2 79 16 79 44S65 90 39.5 90S0 72 0 44S14 -2 39.5 -2ZM39.5 15C26 15 20 25 20 44S26 73 39.5 73S59 63 59 44S53 15 39.5 15Z"/><path transform="translate(583)" d="M0 88V0H23L46 53L69 0H92V88H73V33L53 79H39L19 33V88Z"/></g>
 </svg>

@@ -1,33 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="478" viewBox="0 0 360 478" role="img" aria-labelledby="title">
-  <title id="title">ShadowPlay Notifier 업데이트: 다운로드, 크기와 SHA-256 검증, 교체와 재실행. 설치·재실행 실패 시 이전 앱을 복구하고 설정과 로그를 유지합니다.</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111B32"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#263451" stroke-opacity=".2"/></pattern>
-    <clipPath id="frame"><rect x="1" y="1" width="358" height="476" rx="20"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)"><rect width="360" height="478" fill="url(#bg)"/><rect width="360" height="478" fill="url(#grid)"/></g>
-  <rect x=".75" y=".75" width="358.5" height="476.5" rx="20" fill="none" stroke="#263451" stroke-width="1.5"/>
-  <text x="28" y="36" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="12" font-weight="700" fill="#47C9A2" letter-spacing="1.6">검증 가능한 앱 업데이트</text>
-  <text x="28" y="69" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif" font-size="22" font-weight="700" fill="#F0F4FA" >검증 · 교체 · 복구</text>
-  <rect x="24" y="95" width="146" height="88" rx="10" fill="#121B33" stroke="#293957"/>
-  <text x="37" y="117" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="11" font-weight="700" fill="#47C9A2" >01</text>
-  <text x="37" y="139" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="14" font-weight="700" fill="#F0F4FA" >다운로드</text>
-  <text x="37" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif" font-size="12" font-weight="400" fill="#B9C8DF" >릴리스 파일</text>
-  <rect x="190" y="95" width="146" height="88" rx="10" fill="#121B33" stroke="#293957"/>
-  <text x="203" y="117" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="11" font-weight="700" fill="#47C9A2" >02</text>
-  <text x="203" y="139" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="14" font-weight="700" fill="#F0F4FA" >검증</text>
-  <text x="203" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif" font-size="12" font-weight="400" fill="#B9C8DF" >크기 + SHA-256</text>
-  <rect x="24" y="210" width="146" height="88" rx="10" fill="#121B33" stroke="#293957"/>
-  <text x="37" y="232" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="11" font-weight="700" fill="#47C9A2" >03</text>
-  <text x="37" y="254" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="14" font-weight="700" fill="#F0F4FA" >교체</text>
-  <text x="37" y="275" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif" font-size="12" font-weight="400" fill="#B9C8DF" >새 버전 설치</text>
-  <rect x="190" y="210" width="146" height="88" rx="10" fill="#121B33" stroke="#293957"/>
-  <text x="203" y="232" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="11" font-weight="700" fill="#47C9A2" >04</text>
-  <text x="203" y="254" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="14" font-weight="700" fill="#F0F4FA" >재실행</text>
-  <text x="203" y="275" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif" font-size="12" font-weight="400" fill="#B9C8DF" >업데이트 앱 실행</text>
-  <path d="M174 139h12m-4-4 4 4-4 4M263 188v10H97v8m-4-4 4 4 4-4M174 254h12m-4-4 4 4-4 4" fill="none" stroke="#65D6E6" stroke-width="1.5"/>
-  <text x="28" y="337" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="11" font-weight="700" fill="#F59E5B" >설치·재실행 실패 시</text>
-  <text x="28" y="365" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F4FA" >이전 버전으로 복구합니다.</text>
-  <text x="28" y="389" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif" font-size="15" font-weight="400" fill="#B9C8DF" >설정과 로그는 그대로 유지합니다.</text>
-  <text x="28" y="443" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'Malgun Gothic', 'Apple SD Gothic Neo', monospace" font-size="10" font-weight="400" fill="#7D8FB3" letter-spacing="0.6">사례: ShadowPlay Notifier</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="344" viewBox="0 0 360 344" role="img" id="still" aria-labelledby="title">
+  <title id="title">업데이트 검증과 복구</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .path { animation:verify 4s ease-in-out infinite }
+    }
+    @keyframes verify { from { stroke-dashoffset:16 } to { stroke-dashoffset:-162 } }
+    @media (prefers-reduced-motion:reduce) { .path { display:none } }
+    svg:target .scan, svg:target .path { display:none }
+    svg:target * { animation:none !important }
+  </style>
+  <rect x=".75" y=".75" width="358.5" height="342.5" rx="16" fill="#0D182B" stroke="#2B435D" stroke-width="1.5"/>
+  <text x="18" y="31" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="15" fill="#6BEBCE" font-weight="700">07   /   ShadowPlay Notifier</text>
+  <path d="M37 71V233" stroke="#366678" stroke-width="2"/>
+  <path d="M37 71V233" class="path" stroke="#6BEBCE" stroke-width="2.6" stroke-dasharray="16 162"/>
+  <path d="M37 179H23V305H37M37 233H23" fill="none" stroke="#FFAA78" opacity=".65" stroke-dasharray="4 4"/>
+  <circle cx="37" cy="71" r="17" fill="#133337" stroke="#54C9B0" stroke-width="1.5"/>
+  <text x="37" y="76" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="14" fill="#6BEBCE" text-anchor="middle" font-weight="700">01</text>
+  <text x="68" y="76" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="16" fill="#F2F8FF" font-weight="700">다운로드</text>
+  <text x="158" y="76" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="14" fill="#B5C8DC">새 실행 파일</text>
+  <circle cx="37" cy="125" r="17" fill="#133337" stroke="#54C9B0" stroke-width="1.5"/>
+  <text x="37" y="130" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="14" fill="#6BEBCE" text-anchor="middle" font-weight="700">02</text>
+  <text x="68" y="130" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="16" fill="#F2F8FF" font-weight="700">검증</text>
+  <text x="158" y="130" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="14" fill="#B5C8DC">크기와 SHA-256</text>
+  <circle cx="37" cy="179" r="17" fill="#133337" stroke="#54C9B0" stroke-width="1.5"/>
+  <text x="37" y="184" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="14" fill="#6BEBCE" text-anchor="middle" font-weight="700">03</text>
+  <text x="68" y="184" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="16" fill="#F2F8FF" font-weight="700">교체</text>
+  <text x="158" y="184" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="14" fill="#B5C8DC">기존 파일 백업 후 교체</text>
+  <circle cx="37" cy="233" r="17" fill="#133337" stroke="#54C9B0" stroke-width="1.5"/>
+  <text x="37" y="238" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="14" fill="#6BEBCE" text-anchor="middle" font-weight="700">04</text>
+  <text x="68" y="238" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="16" fill="#F2F8FF" font-weight="700">재실행</text>
+  <text x="158" y="238" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="14" fill="#B5C8DC">새 버전 시작</text>
+  <text x="54" y="296" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="14" fill="#FFAA78" font-weight="700">교체나 재실행 실패</text>
+  <text x="54" y="320" font-family="'Segoe UI', -apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif" font-size="15" fill="#F2F8FF">이전 실행 파일 복원</text>
 </svg>

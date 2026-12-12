@@ -1,85 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" role="img" aria-labelledby="hero-c-title hero-c-desc">
-  <title id="hero-c-title">DEUXDOOM — Independent Software Engineering</title>
-  <desc id="hero-c-desc">Desktop Applications / Automation / Developer Utilities. Practical software. Thoughtful engineering.</desc>
-  <style>
-    .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
-    .mono { font-family: "Cascadia Mono", Consolas, "SF Mono", Menlo, "DejaVu Sans Mono", monospace; }
-    .anim { transform-box: view-box; }
-    .orbit { transform-origin: 610px 120px; animation: spin 120s linear infinite; }
-    .pulse { animation: pulse 4.8s ease-in-out infinite; }
-    .pulse.d2 { animation-delay: 1.6s; }
-    .pulse.d3 { animation-delay: 3.2s; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="318" viewBox="0 0 720 318" role="img" id="still" aria-labelledby="name focus">
+  <title id="name">DEUXDOOM — Software engineering</title>
+  <desc id="focus">Desktop applications, automation and developer utilities</desc>
   <defs>
-    <clipPath id="c-frame"><rect width="720" height="460" rx="24"/></clipPath>
-    <linearGradient id="c-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1020"/>
-      <stop offset="1" stop-color="#0F1832"/>
-    </linearGradient>
-    <radialGradient id="c-glow-cyan" cx="640" cy="40" r="420" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#65D6E6" stop-opacity=".20"/>
-      <stop offset="1" stop-color="#65D6E6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="c-glow-violet" cx="60" cy="500" r="420" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/>
-      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="c-grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#263451" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="c-grid-fade" x1="0" y1="0" x2="1" y2="1">
-      <stop offset=".35" stop-color="#fff" stop-opacity="0"/>
-      <stop offset="1" stop-color="#fff" stop-opacity=".7"/>
-    </linearGradient>
-    <mask id="c-grid-mask"><rect width="720" height="460" fill="url(#c-grid-fade)"/></mask>
-    <linearGradient id="c-title" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#D3DFF2"/>
-    </linearGradient>
-    <linearGradient id="c-rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#65D6E6"/>
-      <stop offset="1" stop-color="#A78BFA"/>
-    </linearGradient>
+    <linearGradient id="night" x2="1" y2="0"><stop stop-color="#111E34"/><stop offset=".58" stop-color="#0A1221"/><stop offset="1" stop-color="#0D1B35"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#2179ED" stop-opacity=".47"/><stop offset="1" stop-color="#2179ED" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1=".1" x2=".94" y2=".98"><stop stop-color="#93FFEE"/><stop offset=".46" stop-color="#46E7E5"/><stop offset="1" stop-color="#4EADFF"/></linearGradient>
+    <linearGradient id="slab" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#16407E"/><stop offset=".5" stop-color="#139CDC"/><stop offset="1" stop-color="#2D48AA"/></linearGradient>
+    <linearGradient id="base"><stop stop-color="#12294A"/><stop offset=".5" stop-color="#2D50A3"/><stop offset="1" stop-color="#111F4B"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#87F8FF"/><stop offset=".48" stop-color="#1B9FCA"/><stop offset=".50" stop-color="#B7FFFF"/><stop offset="1" stop-color="#4162DC"/></linearGradient>
+    <pattern id="mesh" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#5BAFF7" stroke-opacity=".22"/><circle r="1.4" fill="#76CDEB" opacity=".48"/></pattern>
+    <pattern id="fine" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12H12V0" fill="none" stroke="#ABE9FF" stroke-width=".8" opacity=".42"/></pattern>
+    <rect id="panel" x="-116" y="-82" width="232" height="164" rx="17"/>
   </defs>
-
-  <g clip-path="url(#c-frame)">
-    <rect width="720" height="460" fill="url(#c-bg)"/>
-    <rect width="720" height="460" fill="url(#c-grid)" mask="url(#c-grid-mask)" opacity=".7"/>
-    <rect width="720" height="460" fill="url(#c-glow-cyan)"/>
-    <rect width="720" height="460" fill="url(#c-glow-violet)"/>
-
-    <circle cx="610" cy="120" r="70" fill="none" stroke="#2E3F63"/>
-    <circle class="anim orbit" cx="610" cy="120" r="104" fill="none" stroke="#65D6E6" stroke-opacity=".35" stroke-width="1.2" stroke-dasharray="2 10"/>
-    <g fill="#0B1020" stroke-width="1.6">
-      <circle class="pulse" cx="610" cy="16" r="5" stroke="#A78BFA"/>
-      <circle class="pulse d2" cx="707" cy="156" r="5" stroke="#65D6E6"/>
-      <circle class="pulse d3" cx="512" cy="84" r="5" stroke="#65D6E6"/>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .pane { animation: float 7s ease-in-out infinite }
+      .mid { animation: drift 7s ease-in-out infinite }
+      .signal { animation: trace 5s linear infinite }
+      .cursor { animation: breathe 2.8s ease-in-out infinite }
+    }
+    @keyframes float { 50% { transform:translateY(-12px) } }
+    @keyframes drift { 50% { transform:translateY(-5px) } }
+    @keyframes trace { to { stroke-dashoffset:-450 } }
+    @keyframes breathe { 50% { opacity:.3 } }
+    svg:target * { animation:none !important }
+  </style>
+  <linearGradient id="fade"><stop offset="0" stop-color="#111E34"/><stop offset=".58" stop-color="#0A1221"/><stop offset=".66" stop-color="#0A1221" stop-opacity="0"/></linearGradient>
+  <clipPath id="bounds"><rect width="720" height="318" rx="24"/></clipPath>
+  <g clip-path="url(#bounds)">
+    <rect width="720" height="318" fill="url(#night)"/>
+    <g transform="translate(581 110) scale(.64)">
+        <ellipse cy="60" rx="306" ry="218" fill="url(#light)"/>
+        <g transform="matrix(.92 -.44 .89 .465 0 96)">
+          <rect x="-430" y="-260" width="900" height="620" fill="url(#mesh)" opacity=".54"/>
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path id="lines" d="M-390 -160H-245L-206 -121H-167V-49H-90M108 28H175L226 -23H430M-390 42H-220L-167 95H-111L-84 68H-40M-30 67V150L14 194V344" stroke="#3978A7" stroke-width="2"/>
+            <use href="#lines" class="signal" stroke="#70F9E4" stroke-width="3" stroke-dasharray="24 426"/>
+          </g>
+          <g fill="#8FECE8"><circle cx="-245" cy="-160" r="4"/><circle cx="226" cy="-23" r="4"/><circle cx="-167" cy="95" r="4"/><circle cy="194" cx="14" r="4"/></g>
+        </g>
+        <path d="M-170 17V104M170 -10V94M-33 86V179" fill="none" stroke="#82CEFF" stroke-width="1.2" stroke-dasharray="3 5"/>
+        <g transform="translate(0 98)"><g class="base">
+          <g transform="translate(0 9) matrix(.92 -.44 .89 .465 0 0)">
+            <use href="#panel" fill="url(#edge)" stroke="#688BFF" stroke-width="1.8"/>
+          </g>
+          <g transform="matrix(.92 -.44 .89 .465 0 0)">
+            <use href="#panel" fill="url(#base)" fill-opacity=".96" stroke="#688BFF" stroke-width="2.8"/>
+            <use href="#panel" fill="url(#fine)"/>
+            <path d="M-107 26H-81L-57 50H-14L5 69H80M54 -68V-42L91 -5V45H111" fill="none" stroke="#A1FAFF" stroke-width="2" opacity=".66"/>
+            <circle cx="80" cy="69" r="4" fill="#98FCFF"/>
+          </g>
+        </g></g>
+        <g transform="translate(0 49)"><g class="mid">
+          <g transform="translate(0 9) matrix(.92 -.44 .89 .465 0 0)">
+            <use href="#panel" fill="url(#edge)" stroke="#4CCCFF" stroke-width="1.8"/>
+          </g>
+          <g transform="matrix(.92 -.44 .89 .465 0 0)">
+            <use href="#panel" fill="url(#slab)" fill-opacity=".96" stroke="#4CCCFF" stroke-width="2.8"/>
+            <use href="#panel" fill="url(#fine)"/>
+            <path d="M-107 26H-81L-57 50H-14L5 69H80M54 -68V-42L91 -5V45H111" fill="none" stroke="#A1FAFF" stroke-width="2" opacity=".66"/>
+            <circle cx="80" cy="69" r="4" fill="#98FCFF"/>
+          </g>
+        </g></g>
+        <g transform="translate(0 0)"><g class="pane">
+          <g transform="translate(0 9) matrix(.92 -.44 .89 .465 0 0)">
+            <use href="#panel" fill="url(#edge)" stroke="#C8FFFE" stroke-width="1.8"/>
+          </g>
+          <g transform="matrix(.92 -.44 .89 .465 0 0)">
+            <use href="#panel" fill="url(#glass)" fill-opacity=".96" stroke="#C8FFFE" stroke-width="2.8"/>
+            <path d="M-116 -47H116" stroke="#14496E" opacity=".6" stroke-width="2"/>
+            <g fill="#0A4264"><circle cx="-96" cy="-64" r="4"/><circle cx="-82" cy="-64" r="4"/><circle cx="-68" cy="-64" r="4"/></g>
+            <path d="M-51 -12L-20 18L-51 48M-4 48H46" fill="none" stroke="#0B2343" stroke-width="13" stroke-linejoin="round" stroke-linecap="square"/>
+            <path class="cursor" d="M58 -5H65V55H58Z" fill="#F4FFFF"/>
+            <path d="M-104 57L-104 -31M-96 67H94" fill="none" stroke="#FAFFFF" opacity=".26" stroke-width="2"/>
+          </g>
+        </g></g>
     </g>
-
-    <g fill="none" stroke="#65D6E6" stroke-opacity=".7" stroke-width="1.5">
-      <path d="M28 44V28H44"/>
-      <path d="M692 416V432H676"/>
-    </g>
-
-    <rect x="48" y="78" width="12" height="12" fill="#65D6E6"/>
-    <text class="mono" x="72" y="90" font-size="19" letter-spacing="3" fill="#65D6E6">INDEPENDENT SOFTWARE</text>
-    <text class="mono" x="72" y="118" font-size="19" letter-spacing="3" fill="#65D6E6">ENGINEERING</text>
-    <text class="sans" x="42" y="214" font-size="100" font-weight="800" letter-spacing="4" fill="url(#c-title)">DEUXDOOM</text>
-    <rect x="48" y="242" width="72" height="3" rx="1.5" fill="url(#c-rule)"/>
-    <rect x="128" y="243" width="300" height="1" fill="#263451"/>
-
-    <g class="sans" font-size="28" font-weight="500" fill="#B9C8DF">
-      <rect x="48" y="276" width="9" height="9" fill="#65D6E6"/>
-      <text x="70" y="288">Desktop Applications</text>
-      <rect x="48" y="318" width="9" height="9" fill="#A78BFA"/>
-      <text x="70" y="330">Automation</text>
-      <rect x="48" y="360" width="9" height="9" fill="#65D6E6"/>
-      <text x="70" y="372">Developer Utilities</text>
-    </g>
-    <text class="sans" x="48" y="420" font-size="24" fill="#F0F4FA">Practical software.<tspan fill="#C8B8FF" dx="8">Thoughtful engineering.</tspan></text>
+    <rect width="720" height="318" fill="url(#fade)"/>
+    <g transform="translate(35 54) scale(1.12)"><path fill="#5285FF" d="M0 18L8 0H15L7 18Z"/><path fill="#42C3FF" d="M11 18L19 0H26L18 18Z"/><path fill="#63F5D4" d="M22 18L30 0H37L29 18Z"/></g>
+    <text x="91" y="75" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-weight="600" font-size="24" fill="#7CF5DE" letter-spacing="1.9">SOFTWARE ENGINEERING</text>
+    <g transform="translate(35 115) scale(0.61037)" fill="#F4F9FF" fill-rule="evenodd"><path transform="translate(0)" d="M0 0H31C58 0 74 15 74 44S58 88 31 88H0ZM19 17V71H30C47 71 54 62 54 44S47 17 30 17Z"/><path transform="translate(83)" d="M0 0H63L57 17H19V35H55V52H19V71H63V88H0Z"/><path transform="translate(155)" d="M0 0H19V53Q19 72 36.5 72T54 53V0H73V54Q73 90 36.5 90T0 54Z"/><path transform="translate(237)" d="M0 0H22L39 28L56 0H78L50 43L78 88H56L39 59L22 88H0L28 43Z"/><path transform="translate(324)" d="M0 0H31C58 0 74 15 74 44S58 88 31 88H0ZM19 17V71H30C47 71 54 62 54 44S47 17 30 17Z"/><path transform="translate(407)" d="M39.5 -2C65 -2 79 16 79 44S65 90 39.5 90S0 72 0 44S14 -2 39.5 -2ZM39.5 15C26 15 20 25 20 44S26 73 39.5 73S59 63 59 44S53 15 39.5 15Z"/><path transform="translate(495)" d="M39.5 -2C65 -2 79 16 79 44S65 90 39.5 90S0 72 0 44S14 -2 39.5 -2ZM39.5 15C26 15 20 25 20 44S26 73 39.5 73S59 63 59 44S53 15 39.5 15Z"/><path transform="translate(583)" d="M0 88V0H23L46 53L69 0H92V88H73V33L53 79H39L19 33V88Z"/></g>
+    <text x="35" y="222" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-weight="600" font-size="25" fill="#BDD0E8" letter-spacing="1">DESKTOP APPLICATIONS</text>
+    <text x="35" y="265" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-weight="600" font-size="25" fill="#BDD0E8" letter-spacing="1">AUTOMATION   /   DEVELOPER UTILITIES</text>
   </g>
-  <rect x=".75" y=".75" width="718.5" height="458.5" rx="23.5" fill="none" stroke="#263451" stroke-width="1.5"/>
+  <rect x="1" y="1" width="718" height="316" rx="23" fill="none" stroke="#263951" stroke-width="2"/>
 </svg>
