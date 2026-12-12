@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="846" height="506" viewBox="0 0 846 506" role="img" id="still" aria-label="140 releases across 8 apps, 8,463 asset downloads as of 2026-12-12 UTC" data-as-of="2026-12-12">
   <title>140 releases across 8 apps, 8,463 asset downloads as of 2026-12-12 UTC</title>
   <style>
-    @media (prefers-reduced-motion:no-preference) {
-      .bar { transform-origin:0 302px; animation:grow .65s ease-out backwards }
-    }
+    .bar { transform-origin:0 302px; animation:grow .65s ease-out backwards }
     @keyframes grow { from { transform:scaleY(.25); opacity:.5 } }
     svg:target * { animation:none !important }
   </style>

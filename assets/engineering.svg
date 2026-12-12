@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="846" height="244" viewBox="0 0 846 244" role="img" id="still" aria-labelledby="title">
   <title id="title">Repeated frames and generated frames</title>
   <style>
-    @media (prefers-reduced-motion:no-preference) {
-      .scan { animation:play 4.9s steps(7,end) infinite }
-    }
+    .scan { animation:play 4.9s steps(7,end) infinite }
     @keyframes play { to { transform:translateX(635px) } }
-    @media (prefers-reduced-motion:reduce) { .scan { display:none } }
     svg:target .scan, svg:target .path { display:none }
     svg:target * { animation:none !important }
   </style>

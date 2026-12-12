@@ -506,9 +506,7 @@ jobs:
               return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" id="still" aria-label="{title}" data-as-of="{as_of}">
             <title>{title}</title>
             <style>
-              @media (prefers-reduced-motion:no-preference) {{
-                .bar {{ transform-origin:0 {baseline}px; animation:grow .65s ease-out backwards }}
-              }}
+              .bar {{ transform-origin:0 {baseline}px; animation:grow .65s ease-out backwards }}
               @keyframes grow {{ from {{ transform:scaleY(.25); opacity:.5 }} }}
               svg:target * {{ animation:none !important }}
             </style>

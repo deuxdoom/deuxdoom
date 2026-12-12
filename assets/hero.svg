@@ -13,12 +13,10 @@
     <rect id="panel" x="-116" y="-82" width="232" height="164" rx="17"/>
   </defs>
   <style>
-    @media (prefers-reduced-motion:no-preference) {
-      .pane { animation: float 7s ease-in-out infinite }
-      .mid { animation: drift 7s ease-in-out infinite }
-      .signal { animation: trace 5s linear infinite }
-      .cursor { animation: breathe 2.8s ease-in-out infinite }
-    }
+    .pane { animation: float 7s ease-in-out infinite }
+    .mid { animation: drift 7s ease-in-out infinite }
+    .signal { animation: trace 5s linear infinite }
+    .cursor { animation: breathe 2.8s ease-in-out infinite }
     @keyframes float { 50% { transform:translateY(-12px) } }
     @keyframes drift { 50% { transform:translateY(-5px) } }
     @keyframes trace { to { stroke-dashoffset:-450 } }
