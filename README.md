@@ -1,8 +1,8 @@
 <a id="top"></a>
 
 <p align="right">
-  <a href="#releases"><img align="left" src="assets/generated/latest.svg" width="252" alt="Latest stable release · browse downloads"></a>
-  <a href="#top" title="English"><img src="assets/ui/btn-language-en-active.svg" width="96" height="32" alt="English — current language"></a>&nbsp;<a href="README.ko.md" title="한국어로 읽기"><img src="assets/ui/btn-language-ko.svg" width="96" height="32" alt="한국어"></a>
+  <a href="#user-content-releases"><img align="left" src="assets/generated/latest.svg" width="252" alt="Latest stable release · browse downloads"></a>
+  <a href="#user-content-top" title="English"><img src="assets/ui/btn-language-en-active.svg" width="96" height="32" alt="English — current language"></a>&nbsp;<a href="README.ko.md" title="한국어로 읽기"><img src="assets/ui/btn-language-ko.svg" width="96" height="32" alt="한국어"></a>
 </p>
 
 <div align="center">
@@ -20,8 +20,8 @@
 </picture>
 
 <p>
-  <a href="#software"><b>Software</b></a>&nbsp;·&nbsp;<a href="#toolbox"><b>Toolbox</b></a>&nbsp;·&nbsp;<a href="#insights"><b>Activity</b></a> &emsp;
-  <a href="#releases"><b>Releases</b></a>&nbsp;·&nbsp;<a href="#engineering"><b>Engineering</b></a>&nbsp;·&nbsp;<a href="#connect"><b>Connect</b></a>
+  <a href="#user-content-software"><b>Software</b></a>&nbsp;·&nbsp;<a href="#user-content-toolbox"><b>Toolbox</b></a>&nbsp;·&nbsp;<a href="#user-content-insights"><b>Activity</b></a> &emsp;
+  <a href="#user-content-releases"><b>Releases</b></a>&nbsp;·&nbsp;<a href="#user-content-engineering"><b>Engineering</b></a>&nbsp;·&nbsp;<a href="#user-content-connect"><b>Connect</b></a>
 </p>
 
 </div>
@@ -37,14 +37,14 @@ I design, build and maintain Windows apps independently. I use Python and C# for
 <details>
 <summary><b>Find an app by task</b></summary>
 
-- [01 · TVer Downloader](#tver-downloader) — TVer episodes
-- [02 · ChzzkDownloader](#chzzk-downloader) — CHZZK recordings
-- [03 · PICVIUM](#picvium) — Photo editing
-- [04 · FrameDoubler](#frame-doubler) — Frame generation
-- [05 · GamePadTester](#gamepad-tester) — Controller tests
-- [06 · SteamSlice](#steam-slice) — Steam showcases
-- [07 · ShadowPlay Notifier](#shadowplay-notifier) — Recording status
-- [08 · AI Agents Usage Monitor](#ai-agents-usage-monitor) — Usage limits
+- [01 · TVer Downloader](#user-content-tver-downloader) — TVer episodes
+- [02 · ChzzkDownloader](#user-content-chzzk-downloader) — CHZZK recordings
+- [03 · PICVIUM](#user-content-picvium) — Photo editing
+- [04 · FrameDoubler](#user-content-frame-doubler) — Frame generation
+- [05 · GamePadTester](#user-content-gamepad-tester) — Controller tests
+- [06 · SteamSlice](#user-content-steam-slice) — Steam showcases
+- [07 · ShadowPlay Notifier](#user-content-shadowplay-notifier) — Recording status
+- [08 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor) — Usage limits
 
 </details>
 
@@ -122,7 +122,7 @@ Compare up to four photos side by side with synchronized views. Check EXIF data 
 A console can send the same frame twice over a 60 Hz connection. FrameDoubler filters repeated frames and uses NVIDIA VFG or DLSS to generate the motion in between on supported GeForce RTX GPUs.
 
 - Preview and record a capture card feed, or convert a 30 fps recording to 60 fps without a card.
-- Built on [Veyra](https://github.com/Likely7/Veyra-NRVideo) and [PushFPS](https://github.com/DosukaSOL/PushFPS). [See the frame sequence](#engineering).
+- Built on [Veyra](https://github.com/Likely7/Veyra-NRVideo) and [PushFPS](https://github.com/DosukaSOL/PushFPS). [See the frame sequence](#user-content-engineering).
 
 <b>Stack</b>&nbsp; `C++20` `Qt 6 / QML` `FFmpeg` `NVIDIA VFG` `DLSS`<br>
 <b>Distribution</b>&nbsp; [Open source (GPL-3.0)](https://github.com/deuxdoom/FrameDoubler#license) · source&nbsp;published · Windows&nbsp;10/11&nbsp;x64<br>
@@ -224,11 +224,11 @@ I extended [Jens Duttke’s usage-monitor-for-claude](https://github.com/jens-du
 
 | Area | Tools in use |
 |:---|:---|
-| **Desktop&nbsp;UI** | Python · PyQt6 [01](#tver-downloader) [06](#steam-slice) · PySide6 [02](#chzzk-downloader) [05](#gamepad-tester) · Tkinter [07](#shadowplay-notifier) · pywebview [08](#ai-agents-usage-monitor) |
-| **Native&nbsp;code** | C++20 · Qt 6 / QML [04](#frame-doubler) · SDL3 / XInput / HID [05](#gamepad-tester) |
-| **Imaging** | C# · .NET 10 · Avalonia · Magick.NET · LibRaw · PDFium · Vulkan [03](#picvium) |
-| **Video** | FFmpeg [01](#tver-downloader) [02](#chzzk-downloader) [04](#frame-doubler) [06](#steam-slice) · NVENC [01](#tver-downloader) [02](#chzzk-downloader) · NVIDIA VFG / DLSS [04](#frame-doubler) |
-| **Automation** | [SteamSlice CLI](#steam-slice) · [Usage alerts and event commands](#ai-agents-usage-monitor) · [Profile refresh](.github/workflows/refresh-data.yml) |
+| **Desktop&nbsp;UI** | Python · PyQt6 [01](#user-content-tver-downloader) [06](#user-content-steam-slice) · PySide6 [02](#user-content-chzzk-downloader) [05](#user-content-gamepad-tester) · Tkinter [07](#user-content-shadowplay-notifier) · pywebview [08](#user-content-ai-agents-usage-monitor) |
+| **Native&nbsp;code** | C++20 · Qt 6 / QML [04](#user-content-frame-doubler) · SDL3 / XInput / HID [05](#user-content-gamepad-tester) |
+| **Imaging** | C# · .NET 10 · Avalonia · Magick.NET · LibRaw · PDFium · Vulkan [03](#user-content-picvium) |
+| **Video** | FFmpeg [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) [04](#user-content-frame-doubler) [06](#user-content-steam-slice) · NVENC [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) · NVIDIA VFG / DLSS [04](#user-content-frame-doubler) |
+| **Automation** | [SteamSlice CLI](#user-content-steam-slice) · [Usage alerts and event commands](#user-content-ai-agents-usage-monitor) · [Profile refresh](.github/workflows/refresh-data.yml) |
 
 <a id="insights"></a>
 
@@ -247,7 +247,7 @@ The chart covers the eight featured apps. Downloads count GitHub release files, 
 
 ## Latest Releases
 
-My public releases, newest first. Numbers identify featured apps. The only fork included is [08 · AI Agents Usage Monitor](#ai-agents-usage-monitor).
+My public releases, newest first. Numbers identify featured apps. The only fork included is [08 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor).
 
 <!-- releases:start -->
 
@@ -319,6 +319,6 @@ For bugs or feature requests, use Issues when the project has them enabled. Incl
 
 <img src="assets/footer.svg" width="100%" alt="DEUXDOOM">
 
-<sub><a href="#top">Back to top ↑</a></sub>
+<sub><a href="#user-content-top">Back to top ↑</a></sub>
 
 </div>

@@ -1,8 +1,8 @@
 <a id="top"></a>
 
 <p align="right">
-  <a href="#releases"><img align="left" src="assets/generated/latest.svg" width="252" alt="최신 정식 릴리스 목록으로 이동"></a>
-  <a href="README.md" title="Read in English"><img src="assets/ui/btn-language-en.svg" width="96" height="32" alt="English"></a>&nbsp;<a href="#top" title="한국어"><img src="assets/ui/btn-language-ko-active.svg" width="96" height="32" alt="한국어 — 현재 언어"></a>
+  <a href="#user-content-releases"><img align="left" src="assets/generated/latest.svg" width="252" alt="최신 정식 릴리스 목록으로 이동"></a>
+  <a href="README.md" title="Read in English"><img src="assets/ui/btn-language-en.svg" width="96" height="32" alt="English"></a>&nbsp;<a href="#user-content-top" title="한국어"><img src="assets/ui/btn-language-ko-active.svg" width="96" height="32" alt="한국어 — 현재 언어"></a>
 </p>
 
 <div align="center">
@@ -20,8 +20,8 @@
 </picture>
 
 <p>
-  <a href="#software"><b>대&#8288;표&#8288;작</b></a>&nbsp;·&nbsp;<a href="#toolbox"><b>기&#8288;술</b></a>&nbsp;·&nbsp;<a href="#insights"><b>통&#8288;계</b></a> &emsp;
-  <a href="#releases"><b>릴&#8288;리&#8288;스</b></a>&nbsp;·&nbsp;<a href="#engineering"><b>구&#8288;현&nbsp;사&#8288;례</b></a>&nbsp;·&nbsp;<a href="#connect"><b>연&#8288;락</b></a>
+  <a href="#user-content-software"><b>대&#8288;표&#8288;작</b></a>&nbsp;·&nbsp;<a href="#user-content-toolbox"><b>기&#8288;술</b></a>&nbsp;·&nbsp;<a href="#user-content-insights"><b>통&#8288;계</b></a> &emsp;
+  <a href="#user-content-releases"><b>릴&#8288;리&#8288;스</b></a>&nbsp;·&nbsp;<a href="#user-content-engineering"><b>구&#8288;현&nbsp;사&#8288;례</b></a>&nbsp;·&nbsp;<a href="#user-content-connect"><b>연&#8288;락</b></a>
 </p>
 
 </div>
@@ -37,14 +37,14 @@ Windows 앱을 직접 설계하고 개발하며 배포와 유지보수까지 맡
 <details>
 <summary><b>용도별로 앱 찾기</b></summary>
 
-- [01 · TVer Downloader](#tver-downloader) — TVer 회차
-- [02 · ChzzkDownloader](#chzzk-downloader) — 치지직 녹화
-- [03 · PICVIUM](#picvium) — 사진 편집
-- [04 · FrameDoubler](#frame-doubler) — 프레임 생성
-- [05 · GamePadTester](#gamepad-tester) — 게임패드 테스트
-- [06 · SteamSlice](#steam-slice) — Steam 전시대
-- [07 · ShadowPlay Notifier](#shadowplay-notifier) — 녹화 상태
-- [08 · AI Agents Usage Monitor](#ai-agents-usage-monitor) — 사용 한도
+- [01 · TVer Downloader](#user-content-tver-downloader) — TVer 회차
+- [02 · ChzzkDownloader](#user-content-chzzk-downloader) — 치지직 녹화
+- [03 · PICVIUM](#user-content-picvium) — 사진 편집
+- [04 · FrameDoubler](#user-content-frame-doubler) — 프레임 생성
+- [05 · GamePadTester](#user-content-gamepad-tester) — 게임패드 테스트
+- [06 · SteamSlice](#user-content-steam-slice) — Steam 전시대
+- [07 · ShadowPlay Notifier](#user-content-shadowplay-notifier) — 녹화 상태
+- [08 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor) — 사용 한도
 
 </details>
 
@@ -122,7 +122,7 @@ Windows 앱을 직접 설계하고 개발하며 배포와 유지보수까지 맡
 콘솔이 60Hz로 같은 화면을 두 번씩 보내면 중복을 먼저 걷어냅니다. 지원하는 GeForce RTX GPU에서 NVIDIA VFG나 DLSS로 서로 다른 두 화면 사이의 움직임을 만듭니다.
 
 - 캡처 카드 입력을 보면서 녹화하거나, 카드 없이 기존 30fps 녹화본을 60fps로 변환합니다.
-- [Veyra](https://github.com/Likely7/Veyra-NRVideo)와 [PushFPS](https://github.com/DosukaSOL/PushFPS)를 기반으로 개발했습니다. [프레임 생성 원리](#engineering)
+- [Veyra](https://github.com/Likely7/Veyra-NRVideo)와 [PushFPS](https://github.com/DosukaSOL/PushFPS)를 기반으로 개발했습니다. [프레임 생성 원리](#user-content-engineering)
 
 <b>기술</b>&nbsp; `C++20` `Qt 6 / QML` `FFmpeg` `NVIDIA VFG` `DLSS`<br>
 <b>배포</b>&nbsp; [오&#8288;픈&#8288;소&#8288;스 (GPL-3.0)](https://github.com/deuxdoom/FrameDoubler#license) · 소&#8288;스&nbsp;공&#8288;개 · Windows&nbsp;10/11&nbsp;x64<br>
@@ -224,11 +224,11 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 
 | 분야 | 기술과 적용 사례 |
 |:---|:---|
-| **데&#8288;스&#8288;크&#8288;톱&nbsp;UI** | Python · PyQt6 [01](#tver-downloader) [06](#steam-slice) · PySide6 [02](#chzzk-downloader) [05](#gamepad-tester) · Tkinter [07](#shadowplay-notifier) · pywebview [08](#ai-agents-usage-monitor) |
-| **네&#8288;이&#8288;티&#8288;브&nbsp;코&#8288;드** | C++20 · Qt 6 / QML [04](#frame-doubler) · SDL3 / XInput / HID [05](#gamepad-tester) |
-| **이&#8288;미&#8288;지&nbsp;처&#8288;리** | C# · .NET 10 · Avalonia · Magick.NET · LibRaw · PDFium · Vulkan [03](#picvium) |
-| **영&#8288;상&nbsp;처&#8288;리** | FFmpeg [01](#tver-downloader) [02](#chzzk-downloader) [04](#frame-doubler) [06](#steam-slice) · NVENC [01](#tver-downloader) [02](#chzzk-downloader) · NVIDIA VFG / DLSS [04](#frame-doubler) |
-| **자&#8288;동&#8288;화** | [SteamSlice CLI](#steam-slice) · [사용량 알림과 이벤트 명령](#ai-agents-usage-monitor) · [프로필 자동 갱신](.github/workflows/refresh-data.yml) |
+| **데&#8288;스&#8288;크&#8288;톱&nbsp;UI** | Python · PyQt6 [01](#user-content-tver-downloader) [06](#user-content-steam-slice) · PySide6 [02](#user-content-chzzk-downloader) [05](#user-content-gamepad-tester) · Tkinter [07](#user-content-shadowplay-notifier) · pywebview [08](#user-content-ai-agents-usage-monitor) |
+| **네&#8288;이&#8288;티&#8288;브&nbsp;코&#8288;드** | C++20 · Qt 6 / QML [04](#user-content-frame-doubler) · SDL3 / XInput / HID [05](#user-content-gamepad-tester) |
+| **이&#8288;미&#8288;지&nbsp;처&#8288;리** | C# · .NET 10 · Avalonia · Magick.NET · LibRaw · PDFium · Vulkan [03](#user-content-picvium) |
+| **영&#8288;상&nbsp;처&#8288;리** | FFmpeg [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) [04](#user-content-frame-doubler) [06](#user-content-steam-slice) · NVENC [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) · NVIDIA VFG / DLSS [04](#user-content-frame-doubler) |
+| **자&#8288;동&#8288;화** | [SteamSlice CLI](#user-content-steam-slice) · [사용량 알림과 이벤트 명령](#user-content-ai-agents-usage-monitor) · [프로필 자동 갱신](.github/workflows/refresh-data.yml) |
 
 <a id="insights"></a>
 
@@ -247,7 +247,7 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 
 ## 최신 릴리스
 
-공개 프로젝트를 최근 배포 순으로 모았습니다. 오른쪽 위 번호는 대표작 순서입니다. 포크 중에는 별도로 배포하는 [08 · AI Agents Usage Monitor](#ai-agents-usage-monitor)만 포함합니다.
+공개 프로젝트를 최근 배포 순으로 모았습니다. 오른쪽 위 번호는 대표작 순서입니다. 포크 중에는 별도로 배포하는 [08 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor)만 포함합니다.
 
 <!-- releases:start -->
 
@@ -319,6 +319,6 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 
 <img src="assets/footer.svg" width="100%" alt="DEUXDOOM">
 
-<sub><a href="#top">맨 위로 ↑</a></sub>
+<sub><a href="#user-content-top">맨 위로 ↑</a></sub>
 
 </div>
