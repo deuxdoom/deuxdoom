@@ -251,7 +251,12 @@ My public releases, newest first. Numbers identify featured apps. The only fork 
 
 <!-- releases:start -->
 
+<a href="https://github.com/deuxdoom/ImageUpscaler/releases/latest"><img src="assets/generated/releases/image-upscaler.svg" width="276" alt="ImageUpscaler: latest release v1.0.2, 2026-12-13 (UTC)"></a>
+<a href="https://github.com/deuxdoom/PICVIUM/releases/latest"><img src="assets/generated/releases/picvium.svg" width="276" alt="PICVIUM: latest release v1.0.7, 2026-12-13 (UTC)"></a>
+<a href="https://github.com/deuxdoom/ShellTidy/releases/latest"><img src="assets/generated/releases/shell-tidy.svg" width="276" alt="ShellTidy: latest release v0.0.3, 2026-12-13 (UTC)"></a>
+<a href="https://github.com/deuxdoom/SteamSlice/releases/latest"><img src="assets/generated/releases/steam-slice.svg" width="276" alt="SteamSlice: latest release v1.1.0, 2026-12-13 (UTC)"></a>
 <a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: latest release v3.2.3, 2026-12-12 (UTC)"></a>
+<a href="https://github.com/deuxdoom/GamePadTester/releases/latest"><img src="assets/generated/releases/gamepad-tester.svg" width="276" alt="GamePadTester: latest release v3.2.3, 2026-12-12 (UTC)"></a>
 <a href="https://github.com/deuxdoom/usage-monitor-for-claude/releases/latest"><img src="assets/generated/releases/ai-agents-usage-monitor.svg" width="276" alt="AI Agents Usage Monitor: latest release v3.9.1, 2026-12-11 (UTC)"></a>
 <a href="https://github.com/deuxdoom/TVerDownloader/releases/latest"><img src="assets/generated/releases/tver-downloader.svg" width="276" alt="TVer Downloader: latest release v4.5.5, 2026-12-08 (UTC)"></a>
 <a href="https://github.com/deuxdoom/Shadowplay-Notifier/releases/latest"><img src="assets/generated/releases/shadowplay-notifier.svg" width="276" alt="ShadowPlay Notifier: latest release v2.7.5, 2026-12-07 (UTC)"></a>
@@ -259,11 +264,6 @@ My public releases, newest first. Numbers identify featured apps. The only fork 
 <a href="https://github.com/deuxdoom/PARANORMASIGHT-KR-Patch/releases/latest"><img src="assets/generated/releases/paranormasight-kr-patch.svg" width="276" alt="PARANORMASIGHT-KR-Patch: latest release file23-v1.0.1, 2026-11-29 (UTC)"></a>
 <a href="https://github.com/deuxdoom/APEXGIFMAKER/releases/latest"><img src="assets/generated/releases/apexgifmaker.svg" width="276" alt="APEX GIF MAKER: latest release v3.2.0, 2026-11-18 (UTC)"></a>
 <a href="https://github.com/deuxdoom/VideoBatchConverter/releases/latest"><img src="assets/generated/releases/video-batch-converter.svg" width="276" alt="VideoBatchConverter: latest release v3.0.0, 2026-11-17 (UTC)"></a>
-<a href="https://github.com/deuxdoom/SteamSlice/releases/latest"><img src="assets/generated/releases/steam-slice.svg" width="276" alt="SteamSlice: latest release v1.0.1, 2026-11-16 (UTC)"></a>
-<a href="https://github.com/deuxdoom/GamePadTester/releases/latest"><img src="assets/generated/releases/gamepad-tester.svg" width="276" alt="GamePadTester: latest release v3.2.2, 2026-11-05 (UTC)"></a>
-<a href="https://github.com/deuxdoom/PICVIUM/releases/latest"><img src="assets/generated/releases/picvium.svg" width="276" alt="PICVIUM: latest release v1.0.6, 2026-11-02 (UTC)"></a>
-<a href="https://github.com/deuxdoom/ShellTidy/releases/latest"><img src="assets/generated/releases/shell-tidy.svg" width="276" alt="ShellTidy: latest release v0.0.2, 2026-10-27 (UTC)"></a>
-<a href="https://github.com/deuxdoom/ImageUpscaler/releases/latest"><img src="assets/generated/releases/image-upscaler.svg" width="276" alt="ImageUpscaler: latest release v1.0.1, 2026-10-14 (UTC)"></a>
 
 <!-- releases:end -->
 
