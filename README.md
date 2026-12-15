@@ -251,8 +251,8 @@ My public releases, newest first. Numbers identify featured apps. The only fork 
 
 <!-- releases:start -->
 
-<a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: latest release v3.2.5, 2026-12-14 (UTC)"></a>
-<a href="https://github.com/deuxdoom/ResetCast/releases/latest"><img src="assets/generated/releases/reset-cast.svg" width="276" alt="ResetCast: latest release v1.0.0, 2026-12-14 (UTC)"></a>
+<a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: latest release v3.2.6, 2026-12-15 (UTC)"></a>
+<a href="https://github.com/deuxdoom/ResetCast/releases/latest"><img src="assets/generated/releases/reset-cast.svg" width="276" alt="ResetCast: latest release v1.0.1, 2026-12-15 (UTC)"></a>
 <a href="https://github.com/deuxdoom/ImageUpscaler/releases/latest"><img src="assets/generated/releases/image-upscaler.svg" width="276" alt="ImageUpscaler: latest release v1.0.2, 2026-12-13 (UTC)"></a>
 <a href="https://github.com/deuxdoom/PICVIUM/releases/latest"><img src="assets/generated/releases/picvium.svg" width="276" alt="PICVIUM: latest release v1.0.7, 2026-12-13 (UTC)"></a>
 <a href="https://github.com/deuxdoom/ShellTidy/releases/latest"><img src="assets/generated/releases/shell-tidy.svg" width="276" alt="ShellTidy: latest release v0.0.3, 2026-12-13 (UTC)"></a>
