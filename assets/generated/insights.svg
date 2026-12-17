@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="506" viewBox="0 0 846 506" role="img" id="still" aria-label="148 releases across 8 apps, 9,786 asset downloads as of 2026-12-17 UTC" data-as-of="2026-12-17">
-  <title>148 releases across 8 apps, 9,786 asset downloads as of 2026-12-17 UTC</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="506" viewBox="0 0 846 506" role="img" id="still" aria-label="148 releases across 8 apps, 9,943 asset downloads as of 2026-12-17 UTC" data-as-of="2026-12-17">
+  <title>148 releases across 8 apps, 9,943 asset downloads as of 2026-12-17 UTC</title>
   <style>
     .bar { transform-origin:0 302px; animation:grow .65s ease-out backwards }
     @keyframes grow { from { transform:scaleY(.25); opacity:.5 } }
@@ -11,7 +11,7 @@
   <text x="30" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">148</text>
   <text x="30" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#A6BBD1" font-weight="400">Releases</text>
   <path d="M282 51v46" stroke="#304661"/>
-  <text x="292" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">9,786</text>
+  <text x="292" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">9,943</text>
   <text x="292" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#A6BBD1" font-weight="400">Downloads</text>
   <path d="M544 51v46" stroke="#304661"/>
   <text x="554" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">Feb 2013</text>
@@ -104,7 +104,7 @@
   <rect x="444" y="385" width="9" height="9" rx="2" fill="#47C9A2"/>
   <text x="462" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#47C9A2" font-weight="600">02</text>
   <text x="489" y="394" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">ChzzkDownloader</text>
-  <text x="816" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">1,791</text>
+  <text x="816" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">1,792</text>
   <path d="M30 404H402" stroke="#223650"/>
   <rect x="30" y="414" width="9" height="9" rx="2" fill="#00C8FF"/>
   <text x="48" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#00C8FF" font-weight="600">03</text>
@@ -114,12 +114,12 @@
   <rect x="444" y="414" width="9" height="9" rx="2" fill="#FF6B3D"/>
   <text x="462" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#FF6B3D" font-weight="600">04</text>
   <text x="489" y="423" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">FrameDoubler</text>
-  <text x="816" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">1,838</text>
+  <text x="816" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">1,991</text>
   <path d="M30 433H402" stroke="#223650"/>
   <rect x="30" y="443" width="9" height="9" rx="2" fill="#5B9DF5"/>
   <text x="48" y="452" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#5B9DF5" font-weight="600">05</text>
   <text x="75" y="452" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">GamePadTester</text>
-  <text x="402" y="452" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">473</text>
+  <text x="402" y="452" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">476</text>
   <path d="M444 433H816" stroke="#223650"/>
   <rect x="444" y="443" width="9" height="9" rx="2" fill="#A78BFA"/>
   <text x="462" y="452" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A78BFA" font-weight="600">06</text>
