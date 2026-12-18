@@ -251,7 +251,7 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 
 <!-- releases:start -->
 
-<a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: 최신 정식 릴리스 v3.2.8, 2026-12-17(UTC)"></a>
+<a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: 최신 정식 릴리스 v3.2.9, 2026-12-18(UTC)"></a>
 <a href="https://github.com/deuxdoom/ResetCast/releases/latest"><img src="assets/generated/releases/reset-cast.svg" width="276" alt="ResetCast: 최신 정식 릴리스 v1.0.1, 2026-12-15(UTC)"></a>
 <a href="https://github.com/deuxdoom/ImageUpscaler/releases/latest"><img src="assets/generated/releases/image-upscaler.svg" width="276" alt="ImageUpscaler: 최신 정식 릴리스 v1.0.2, 2026-12-13(UTC)"></a>
 <a href="https://github.com/deuxdoom/PICVIUM/releases/latest"><img src="assets/generated/releases/picvium.svg" width="276" alt="PICVIUM: 최신 정식 릴리스 v1.0.7, 2026-12-13(UTC)"></a>
