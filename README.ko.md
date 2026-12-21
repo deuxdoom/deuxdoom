@@ -251,11 +251,12 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 
 <!-- releases:start -->
 
+<a href="https://github.com/deuxdoom/MDViewer/releases/latest"><img src="assets/generated/releases/mdviewer.svg" width="276" alt="MDViewer: 최신 정식 릴리스 v0.0.1, 2026-12-21(UTC)"></a>
+<a href="https://github.com/deuxdoom/ShellTidy/releases/latest"><img src="assets/generated/releases/shell-tidy.svg" width="276" alt="ShellTidy: 최신 정식 릴리스 v0.0.4, 2026-12-21(UTC)"></a>
 <a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: 최신 정식 릴리스 v3.2.11, 2026-12-19(UTC)"></a>
 <a href="https://github.com/deuxdoom/ResetCast/releases/latest"><img src="assets/generated/releases/reset-cast.svg" width="276" alt="ResetCast: 최신 정식 릴리스 v1.0.1, 2026-12-15(UTC)"></a>
 <a href="https://github.com/deuxdoom/ImageUpscaler/releases/latest"><img src="assets/generated/releases/image-upscaler.svg" width="276" alt="ImageUpscaler: 최신 정식 릴리스 v1.0.2, 2026-12-13(UTC)"></a>
 <a href="https://github.com/deuxdoom/PICVIUM/releases/latest"><img src="assets/generated/releases/picvium.svg" width="276" alt="PICVIUM: 최신 정식 릴리스 v1.0.7, 2026-12-13(UTC)"></a>
-<a href="https://github.com/deuxdoom/ShellTidy/releases/latest"><img src="assets/generated/releases/shell-tidy.svg" width="276" alt="ShellTidy: 최신 정식 릴리스 v0.0.3, 2026-12-13(UTC)"></a>
 <a href="https://github.com/deuxdoom/SteamSlice/releases/latest"><img src="assets/generated/releases/steam-slice.svg" width="276" alt="SteamSlice: 최신 정식 릴리스 v1.1.0, 2026-12-13(UTC)"></a>
 <a href="https://github.com/deuxdoom/GamePadTester/releases/latest"><img src="assets/generated/releases/gamepad-tester.svg" width="276" alt="GamePadTester: 최신 정식 릴리스 v3.2.3, 2026-12-12(UTC)"></a>
 <a href="https://github.com/deuxdoom/usage-monitor-for-claude/releases/latest"><img src="assets/generated/releases/ai-agents-usage-monitor.svg" width="276" alt="AI Agents Usage Monitor: 최신 정식 릴리스 v3.9.1, 2026-12-11(UTC)"></a>
