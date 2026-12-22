@@ -1,5 +1,5 @@
 # Regenerates assets/generated/ (release badges, latest strip and charts) and the
-# release grids in README.md / README.ko.md from public GitHub data, and commits
+# release grid in README.md from public GitHub data, and commits
 # only when the generated content actually changes.
 #
 # This file is self-contained: the project list and the generator script are
@@ -96,7 +96,7 @@ jobs:
                 "name": "ShadowPlay Notifier",
                 "slug": "shadowplay-notifier",
                 "accent": "#F2626B",
-                "cover": ["assets/wallpaper.png"]
+                "cover": ["assets/main.png"]
               },
               {
                 "no": "07",
@@ -130,7 +130,7 @@ jobs:
               assets/generated/releases/<slug>.svg  release card in the grid, one per listed repository
               assets/generated/latest.svg           jump link to the latest release
               assets/generated/insights*.svg        totals and monthly release activity (featured projects)
-              README.md, README.ko.md               only the release grid between the
+              README.md                             only the release grid between the
                                                     <!-- releases:start --> / <!-- releases:end --> markers
 
           The release grid lists the featured projects plus every other public, non-fork
@@ -409,16 +409,17 @@ jobs:
           def latest_link(projects: list[dict]) -> str:
               """A fixed-size jump to the newest stable item in the release grid."""
               item = max((p for p in projects if p["stable"]), key=lambda p: p["stable"]["published"], default=None)
-              label = item["name"] + " " + version(item["stable"]["tag"]) if item else "All releases"
-              title = escape("Latest stable release · " + label, {'"': '&quot;'})
-              return f"""<svg xmlns="http://www.w3.org/2000/svg" width="268" height="40" viewBox="0 0 268 40" role="img" aria-label="{title}">
+              name = item["name"] if item else "All releases"
+              tag = version(item["stable"]["tag"]) if item else ""
+              title = escape(f"Latest stable release · {name} {tag}".rstrip(), {'"': '&quot;'})
+              return f"""<svg xmlns="http://www.w3.org/2000/svg" width="138" height="40" viewBox="0 0 138 40" role="img" aria-label="{title}">
             <title>{title}</title>
-            <rect x=".5" y=".5" width="267" height="31" rx="7" fill="#101E33" stroke="#304867"/>
-            <path d="M15 12a4 4 0 1 0 0 8a4 4 0 1 0 0-8" fill="#63EBD7"/>
-            <text x="26" y="20.4" fill="#74E9D6" font-family="{MONO}" font-size="12" font-weight="700" letter-spacing="1">LATEST</text>
-            <path d="M85 8v16" stroke="#34516A"/>
-            <text x="97" y="20.5" fill="#F3F8FF" font-family="{SANS}" font-size="13" font-weight="600"{fit(label, 13, 140)}>{escape(label)}</text>
-            <path d="M251 10v11m-5-5 5 5 5-5" stroke="#63EBD7" fill="none" stroke-width="1.6" stroke-linecap="round"/>
+            <rect x=".75" y=".75" width="136.5" height="38.5" rx="8" fill="#101E33" stroke="#304867" stroke-width="1.5"/>
+            <circle cx="13" cy="12" r="3" fill="#63EBD7"/>
+            <text x="21" y="15.5" fill="#74E9D6" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1">LATEST</text>
+            <text x="127" y="15.5" text-anchor="end" fill="#BCD2EA" font-family="{MONO}" font-size="11.5" font-weight="600"{fit(tag, 13, 56)}>{escape(tag)}</text>
+            <text x="10" y="31" fill="#F3F8FF" font-family="{SANS}" font-size="13" font-weight="600"{fit(name, 13, 102)}>{escape(name)}</text>
+            <path d="M123 22v9m-4-4 4 4 4-4" stroke="#63EBD7" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
           """
 
@@ -519,23 +520,18 @@ jobs:
           # --------------------------------------------------------------------------- README release grid
 
           GRID_START, GRID_END = "<!-- releases:start -->", "<!-- releases:end -->"
-          # alt text per README: (stable release, no stable release)
-          GRIDS = {
-              "README.md": ("{name}: latest release {tag}, {date} (UTC)", "{name}: no stable release yet"),
-              "README.ko.md": ("{name}: 최신 정식 릴리스 {tag}, {date}(UTC)", "{name}: 정식 릴리스 없음"),
-          }
 
 
-          def release_grid(projects: list[dict], owner: str, alts: tuple[str, str]) -> str:
+          def release_grid(projects: list[dict], owner: str) -> str:
               """One linked card per repository; the cards wrap into 3, 2 or 1 per row with the page width."""
               lines = []
               for p in projects:
                   url = f"https://github.com/{owner}/{p['repo']}"
                   if p["stable"]:
                       target = f"{url}/releases/latest"
-                      alt = alts[0].format(name=p["name"], tag=version(p["stable"]["tag"]), date=f"{p['stable']['published']:%Y-%m-%d}")
+                      alt = f"{p['name']}: latest release {version(p['stable']['tag'])}, {p['stable']['published']:%Y-%m-%d} (UTC)"
                   else:
-                      target, alt = f"{url}/releases", alts[1].format(name=p["name"])
+                      target, alt = f"{url}/releases", f"{p['name']}: no stable release yet"
                   lines.append(
                       f'<a href="{target}"><img src="assets/generated/releases/{p["slug"]}.svg" '
                       f'width="{CARD_W}" alt="{escape(alt, {chr(34): "&quot;"})}"></a>'
@@ -583,11 +579,10 @@ jobs:
               )
 
               try:
-                  for name, alts in GRIDS.items():
-                      path = ROOT / name
-                      outputs[path] = with_grid(path.read_text(encoding="utf-8"), release_grid(listed, config["owner"], alts))
+                  path = ROOT / "README.md"
+                  outputs[path] = with_grid(path.read_text(encoding="utf-8"), release_grid(listed, config["owner"]))
               except (OSError, ValueError) as error:
-                  print(f"error: cannot update the README release grids, keeping existing files: {error}", file=sys.stderr)
+                  print(f"error: cannot update the README release grid, keeping existing files: {error}", file=sys.stderr)
                   return 1
 
               # Keep the previous "as of" date unless the data itself changed, so an
@@ -622,20 +617,20 @@ jobs:
               sys.exit(main())
           PY
 
-      - name: Generate release badges, grids and insights
+      - name: Generate release badges, grid and insights
         run: python3 scripts/update_insights.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit changes
         run: |
-          if [ -z "$(git status --porcelain -- assets/generated README.md README.ko.md)" ]; then
+          if [ -z "$(git status --porcelain -- assets/generated README.md)" ]; then
             echo "No data changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- assets/generated README.md README.ko.md
+          git add -A -- assets/generated README.md
           git commit -m "chore: refresh release data"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"

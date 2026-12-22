@@ -1,15 +1,12 @@
 <a id="top"></a>
 
-<p align="right">
-  <a href="#user-content-releases"><img align="left" src="assets/generated/latest.svg" width="252" alt="Latest stable release · browse downloads"></a>
-  <a href="#user-content-top" title="English"><img src="assets/ui/btn-language-en-active.svg" width="96" height="32" alt="English — current language"></a>&nbsp;<a href="README.ko.md" title="한국어로 읽기"><img src="assets/ui/btn-language-ko.svg" width="96" height="32" alt="한국어"></a>
+<p align="center">
+  <a href="#user-content-releases" title="Browse releases"><img src="assets/generated/latest.svg" width="138" height="40" alt="Latest stable release · browse downloads"></a>&nbsp;&nbsp;<a href="https://litt.ly/deuxdoom" title="Buy me a coffee"><img src="assets/ui/btn-support.svg" width="90" height="40" alt="Support"></a>
 </p>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/hero-compact-still.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png">
   <source media="(max-width: 640px)" srcset="assets/hero-compact.png">
   <img src="assets/hero.png" width="100%" alt="DEUXDOOM — Software engineering. Desktop applications, automation and developer utilities.">
 </picture>
@@ -159,7 +156,7 @@ Check stick drift, circularity and snapback using raw input. A dedicated C++ thr
 
 **Recording status on a second monitor**
 
-<a href="https://github.com/deuxdoom/Shadowplay-Notifier"><img align="right" width="396" src="assets/projects/06-shadowplay-notifier.png" alt="ShadowPlay Notifier in idle mode with a clock, weather and the current track"></a>
+<a href="https://github.com/deuxdoom/Shadowplay-Notifier"><img align="right" width="396" src="assets/projects/06-shadowplay-notifier.png" alt="ShadowPlay Notifier showing recording time, file size, bitrate and the event log"></a>
 
 See elapsed time, file size and remaining disk space while recording with ShadowPlay, AVerMedia Streaming Center or Veyra.
 
@@ -237,8 +234,6 @@ A global reset can take time to reach your account. ResetCast checks your 5-hour
 The chart covers the eight featured apps. Downloads count GitHub release files, including repeat downloads.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/generated/insights-compact.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/generated/insights.svg#still">
   <source media="(max-width: 640px)" srcset="assets/generated/insights-compact.svg">
   <img src="assets/generated/insights.svg" width="100%" alt="Total releases, release file downloads by app and monthly release counts over the past 12 months">
 </picture>
@@ -280,8 +275,6 @@ My public releases, newest first. Numbers identify featured apps. The only fork 
 A 30 fps game can send each frame twice. In [FrameDoubler](https://github.com/deuxdoom/FrameDoubler#how-it-works), removing the duplicates lets the frame generator estimate a position between two distinct frames. Follow the dot across the two rows.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/engineering-compact.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering.svg#still">
   <source media="(max-width: 640px)" srcset="assets/engineering-compact.svg">
   <img src="assets/engineering.svg" width="100%" alt="The top row repeats each position twice. The lower row inserts a new position halfway between successive originals.">
 </picture>
@@ -291,8 +284,6 @@ A 30 fps game can send each frame twice. In [FrameDoubler](https://github.com/de
 [ShadowPlay Notifier](https://github.com/deuxdoom/Shadowplay-Notifier/blob/main/README.md) checks the new executable’s size and SHA-256 before closing the running app. If replacement or restart fails, it restores the previous executable. Settings and logs survive the swap.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/update-flow-compact.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/update-flow.svg#still">
   <source media="(max-width: 640px)" srcset="assets/update-flow-compact.svg">
   <img src="assets/update-flow.svg" width="100%" alt="Download, verify, replace and restart. Restore the backup if replacement or restart fails.">
 </picture>

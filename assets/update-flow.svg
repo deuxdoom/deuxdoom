@@ -7,7 +7,7 @@
     svg:target * { animation:none !important }
   </style>
   <rect x=".75" y=".75" width="844.5" height="204.5" rx="16" fill="#0D182B" stroke="#2B435D" stroke-width="1.5"/>
-  <text x="26" y="31" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="15" fill="#6BEBCE" font-weight="700">07   /   ShadowPlay Notifier</text>
+  <text x="26" y="31" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="15" fill="#6BEBCE" font-weight="700">06   /   ShadowPlay Notifier</text>
   <path d="M48 73H648" stroke="#366678" stroke-width="2"/>
   <path d="M48 73H648" class="path" stroke="#6BEBCE" stroke-width="2.6" stroke-dasharray="76 600"/>
   <path d="M448 73V50H818V167H48M648 73V50" fill="none" stroke="#FFAA78" opacity=".65" stroke-dasharray="4 4"/>
