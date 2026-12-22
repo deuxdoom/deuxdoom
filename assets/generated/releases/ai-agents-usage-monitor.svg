@@ -8,7 +8,7 @@
   </defs>
   <rect x=".75" y=".75" width="274.5" height="62.5" rx="10" fill="url(#bg)" stroke="#283E5B" stroke-width="1.5"/>
   <rect x="8" y="14" width="3" height="36" rx="1.5" fill="#F59E5B"/>
-  <text x="262" y="26" text-anchor="end" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="700" fill="#F59E5B">08</text>
+  <text x="262" y="26" text-anchor="end" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="700" fill="#F59E5B">07</text>
   <text x="20" y="27" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#F0F4FA">AI Agents Usage Monitor</text>
   <rect x="20" y="36" width="70" height="20" rx="5" fill="#1D2A45" stroke="#2E3F63"/>
   <circle cx="29" cy="46" r="3.5" fill="#63EBD7"/>

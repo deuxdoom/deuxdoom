@@ -8,10 +8,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/hero-compact.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.svg#still">
-  <source media="(max-width: 640px)" srcset="assets/hero-compact.svg">
-  <img src="assets/hero.svg" width="100%" alt="DEUXDOOM — Software engineering. Desktop applications, automation and developer utilities.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/hero-compact-still.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png">
+  <source media="(max-width: 640px)" srcset="assets/hero-compact.png">
+  <img src="assets/hero.png" width="100%" alt="DEUXDOOM — Software engineering. Desktop applications, automation and developer utilities.">
 </picture>
 
 <picture>
@@ -42,9 +42,9 @@ I design, build and maintain Windows apps independently. I use Python and C# for
 - [03 · PICVIUM](#user-content-picvium) — Photo editing
 - [04 · FrameDoubler](#user-content-frame-doubler) — Frame generation
 - [05 · GamePadTester](#user-content-gamepad-tester) — Controller tests
-- [06 · SteamSlice](#user-content-steam-slice) — Steam showcases
-- [07 · ShadowPlay Notifier](#user-content-shadowplay-notifier) — Recording status
-- [08 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor) — Usage limits
+- [06 · ShadowPlay Notifier](#user-content-shadowplay-notifier) — Recording status
+- [07 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor) — Usage limits
+- [08 · ResetCast](#user-content-reset-cast) — Codex reset alerts
 
 </details>
 
@@ -153,34 +153,13 @@ Check stick drift, circularity and snapback using raw input. A dedicated C++ thr
 
 <br clear="right">
 
-<a id="steam-slice"></a>
-
-### 06 · SteamSlice
-
-**Five animated panels for a Steam Workshop showcase**
-
-<a href="https://github.com/deuxdoom/SteamSlice"><img align="right" width="396" src="assets/projects/06-steam-slice.png" alt="SteamSlice previewing five numbered panels with their file sizes"></a>
-
-Select a segment of a video or open a GIF. SteamSlice accounts for the four-pixel gaps between panels so the scene lines up across a Steam profile.
-
-- Preview five 188 px slices and check the file size of each one.
-- Compress each GIF locally, reducing colors before dropping frames to meet the upload limit.
-
-<b>Stack</b>&nbsp; `Python` `PyQt6` `Gifsicle` `FFmpeg` `PyInstaller`<br>
-<b>Distribution</b>&nbsp; [Open source (GPL-3.0)](https://github.com/deuxdoom/SteamSlice#license) · source&nbsp;published · Windows&nbsp;10/11&nbsp;x64<br>
-<b>Latest</b>&nbsp; <a href="https://github.com/deuxdoom/SteamSlice/releases/latest"><img align="absmiddle" src="assets/generated/release-steam-slice.svg" alt="Latest stable release of SteamSlice"></a>
-
-<a href="https://github.com/deuxdoom/SteamSlice"><img width="88" src="assets/ui/btn-repository.svg" alt="Repository"></a> <a href="https://github.com/deuxdoom/SteamSlice/releases/latest"><img width="88" src="assets/ui/btn-download.svg" alt="Download"></a> <a href="https://deuxdoom.github.io/SteamSlice/"><img width="88" src="assets/ui/btn-website.svg" alt="Website"></a>
-
-<br clear="right">
-
 <a id="shadowplay-notifier"></a>
 
-### 07 · ShadowPlay Notifier
+### 06 · ShadowPlay Notifier
 
 **Recording status on a second monitor**
 
-<a href="https://github.com/deuxdoom/Shadowplay-Notifier"><img align="right" width="396" src="assets/projects/07-shadowplay-notifier.png" alt="ShadowPlay Notifier in idle mode with a clock, weather and the current track"></a>
+<a href="https://github.com/deuxdoom/Shadowplay-Notifier"><img align="right" width="396" src="assets/projects/06-shadowplay-notifier.png" alt="ShadowPlay Notifier in idle mode with a clock, weather and the current track"></a>
 
 See elapsed time, file size and remaining disk space while recording with ShadowPlay, AVerMedia Streaming Center or Veyra.
 
@@ -197,11 +176,11 @@ See elapsed time, file size and remaining disk space while recording with Shadow
 
 <a id="ai-agents-usage-monitor"></a>
 
-### 08 · AI Agents Usage Monitor
+### 07 · AI Agents Usage Monitor
 
 **Claude and Codex usage limits in the Windows tray**
 
-<a href="https://github.com/deuxdoom/usage-monitor-for-claude"><img align="right" width="396" src="assets/projects/08-ai-agents-usage-monitor.png" alt="AI Agents Usage Monitor with the detailed popup and single-line usage bar"></a>
+<a href="https://github.com/deuxdoom/usage-monitor-for-claude"><img align="right" width="396" src="assets/projects/07-ai-agents-usage-monitor.png" alt="AI Agents Usage Monitor with the detailed popup and single-line usage bar"></a>
 
 I extended [Jens Duttke’s usage-monitor-for-claude](https://github.com/jens-duttke/usage-monitor-for-claude) with Codex support, a one-line view next to the clock and a verified in-app updater.
 
@@ -216,6 +195,27 @@ I extended [Jens Duttke’s usage-monitor-for-claude](https://github.com/jens-du
 
 <br clear="right">
 
+<a id="reset-cast"></a>
+
+### 08 · ResetCast
+
+**Codex reset alerts on a miniature retro TV**
+
+<a href="https://github.com/deuxdoom/ResetCast"><img align="right" width="396" src="assets/projects/08-reset-cast.png" alt="Six ResetCast TV screens, including the reset forecast, countdown and 5-hour refill"></a>
+
+A global reset can take time to reach your account. ResetCast checks your 5-hour and weekly limits through the local Codex CLI and alerts you when your usage drops.
+
+- See the 24-hour forecast and count down to an announced reset.
+- Keep alerts on while the TV is hidden in the system tray.
+
+<b>Stack</b>&nbsp; `C#` `.NET Framework 4.8` `WinForms` `System.Drawing`<br>
+<b>Distribution</b>&nbsp; [Open source (MIT)](https://github.com/deuxdoom/ResetCast#license) · source&nbsp;published · Windows&nbsp;10&nbsp;1903+&nbsp;/&nbsp;11<br>
+<b>Latest</b>&nbsp; <a href="https://github.com/deuxdoom/ResetCast/releases/latest"><img align="absmiddle" src="assets/generated/release-reset-cast.svg" alt="Latest stable release of ResetCast"></a>
+
+<a href="https://github.com/deuxdoom/ResetCast"><img width="88" src="assets/ui/btn-repository.svg" alt="Repository"></a> <a href="https://github.com/deuxdoom/ResetCast/releases/latest"><img width="88" src="assets/ui/btn-download.svg" alt="Download"></a> <a href="https://deuxdoom.github.io/ResetCast/"><img width="88" src="assets/ui/btn-website.svg" alt="Website"></a>
+
+<br clear="right">
+
 <sub>All trademarks belong to their respective owners. These independent projects have no affiliation with or endorsement from the companies named above.</sub>
 
 <a id="toolbox"></a>
@@ -224,11 +224,11 @@ I extended [Jens Duttke’s usage-monitor-for-claude](https://github.com/jens-du
 
 | Area | Tools in use |
 |:---|:---|
-| **Desktop&nbsp;UI** | Python · PyQt6 [01](#user-content-tver-downloader) [06](#user-content-steam-slice) · PySide6 [02](#user-content-chzzk-downloader) [05](#user-content-gamepad-tester) · Tkinter [07](#user-content-shadowplay-notifier) · pywebview [08](#user-content-ai-agents-usage-monitor) |
+| **Desktop&nbsp;UI** | Python · PyQt6 [01](#user-content-tver-downloader) · PySide6 [02](#user-content-chzzk-downloader) [05](#user-content-gamepad-tester) · Tkinter [06](#user-content-shadowplay-notifier) · pywebview [07](#user-content-ai-agents-usage-monitor) · WinForms [08](#user-content-reset-cast) |
 | **Native&nbsp;code** | C++20 · Qt 6 / QML [04](#user-content-frame-doubler) · SDL3 / XInput / HID [05](#user-content-gamepad-tester) |
 | **Imaging** | C# · .NET 10 · Avalonia · Magick.NET · LibRaw · PDFium · Vulkan [03](#user-content-picvium) |
-| **Video** | FFmpeg [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) [04](#user-content-frame-doubler) [06](#user-content-steam-slice) · NVENC [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) · NVIDIA VFG / DLSS [04](#user-content-frame-doubler) |
-| **Automation** | [SteamSlice CLI](#user-content-steam-slice) · [Usage alerts and event commands](#user-content-ai-agents-usage-monitor) · [Profile refresh](.github/workflows/refresh-data.yml) |
+| **Video** | FFmpeg [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) [04](#user-content-frame-doubler) · NVENC [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) · NVIDIA VFG / DLSS [04](#user-content-frame-doubler) |
+| **Automation** | [Codex reset alerts](#user-content-reset-cast) · [Usage alerts and event commands](#user-content-ai-agents-usage-monitor) · [Profile refresh](.github/workflows/refresh-data.yml) |
 
 <a id="insights"></a>
 
@@ -247,10 +247,12 @@ The chart covers the eight featured apps. Downloads count GitHub release files, 
 
 ## Latest Releases
 
-My public releases, newest first. Numbers identify featured apps. The only fork included is [08 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor).
+My public releases, newest first. Numbers identify featured apps. The only fork included is [07 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor).
 
 <!-- releases:start -->
 
+<a href="https://github.com/deuxdoom/ChzzkDownloader/releases/latest"><img src="assets/generated/releases/chzzk-downloader.svg" width="276" alt="ChzzkDownloader: latest release v1.0.12, 2026-12-22 (UTC)"></a>
+<a href="https://github.com/deuxdoom/TVerDownloader/releases/latest"><img src="assets/generated/releases/tver-downloader.svg" width="276" alt="TVer Downloader: latest release v4.5.6, 2026-12-22 (UTC)"></a>
 <a href="https://github.com/deuxdoom/MDViewer/releases/latest"><img src="assets/generated/releases/mdviewer.svg" width="276" alt="MDViewer: latest release v0.0.1, 2026-12-21 (UTC)"></a>
 <a href="https://github.com/deuxdoom/ShellTidy/releases/latest"><img src="assets/generated/releases/shell-tidy.svg" width="276" alt="ShellTidy: latest release v0.0.4, 2026-12-21 (UTC)"></a>
 <a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: latest release v3.2.11, 2026-12-19 (UTC)"></a>
@@ -260,9 +262,7 @@ My public releases, newest first. Numbers identify featured apps. The only fork 
 <a href="https://github.com/deuxdoom/SteamSlice/releases/latest"><img src="assets/generated/releases/steam-slice.svg" width="276" alt="SteamSlice: latest release v1.1.0, 2026-12-13 (UTC)"></a>
 <a href="https://github.com/deuxdoom/GamePadTester/releases/latest"><img src="assets/generated/releases/gamepad-tester.svg" width="276" alt="GamePadTester: latest release v3.2.3, 2026-12-12 (UTC)"></a>
 <a href="https://github.com/deuxdoom/usage-monitor-for-claude/releases/latest"><img src="assets/generated/releases/ai-agents-usage-monitor.svg" width="276" alt="AI Agents Usage Monitor: latest release v3.9.1, 2026-12-11 (UTC)"></a>
-<a href="https://github.com/deuxdoom/TVerDownloader/releases/latest"><img src="assets/generated/releases/tver-downloader.svg" width="276" alt="TVer Downloader: latest release v4.5.5, 2026-12-08 (UTC)"></a>
 <a href="https://github.com/deuxdoom/Shadowplay-Notifier/releases/latest"><img src="assets/generated/releases/shadowplay-notifier.svg" width="276" alt="ShadowPlay Notifier: latest release v2.7.5, 2026-12-07 (UTC)"></a>
-<a href="https://github.com/deuxdoom/ChzzkDownloader/releases/latest"><img src="assets/generated/releases/chzzk-downloader.svg" width="276" alt="ChzzkDownloader: latest release v1.0.11, 2026-12-04 (UTC)"></a>
 <a href="https://github.com/deuxdoom/PARANORMASIGHT-KR-Patch/releases/latest"><img src="assets/generated/releases/paranormasight-kr-patch.svg" width="276" alt="PARANORMASIGHT-KR-Patch: latest release file23-v1.0.1, 2026-11-29 (UTC)"></a>
 <a href="https://github.com/deuxdoom/APEXGIFMAKER/releases/latest"><img src="assets/generated/releases/apexgifmaker.svg" width="276" alt="APEX GIF MAKER: latest release v3.2.0, 2026-11-18 (UTC)"></a>
 <a href="https://github.com/deuxdoom/VideoBatchConverter/releases/latest"><img src="assets/generated/releases/video-batch-converter.svg" width="276" alt="VideoBatchConverter: latest release v3.0.0, 2026-11-17 (UTC)"></a>
@@ -313,7 +313,7 @@ For bugs or feature requests, use Issues when the project has them enabled. Incl
 <details>
 <summary>Project websites</summary>
 
-[TVer Downloader](https://deuxdoom.github.io/TVerDownloader/) · [ChzzkDownloader](https://deuxdoom.github.io/ChzzkDownloader/) · [PICVIUM](https://deuxdoom.github.io/PICVIUM/) · [FrameDoubler](https://deuxdoom.github.io/FrameDoubler/) · [GamePadTester](https://deuxdoom.github.io/GamePadTester/) · [SteamSlice](https://deuxdoom.github.io/SteamSlice/) · [ShadowPlay Notifier](https://deuxdoom.github.io/Shadowplay-Notifier/) · [AI Agents Usage Monitor](https://deuxdoom.github.io/usage-monitor-for-claude/)
+[TVer Downloader](https://deuxdoom.github.io/TVerDownloader/) · [ChzzkDownloader](https://deuxdoom.github.io/ChzzkDownloader/) · [PICVIUM](https://deuxdoom.github.io/PICVIUM/) · [FrameDoubler](https://deuxdoom.github.io/FrameDoubler/) · [GamePadTester](https://deuxdoom.github.io/GamePadTester/) · [ShadowPlay Notifier](https://deuxdoom.github.io/Shadowplay-Notifier/) · [AI Agents Usage Monitor](https://deuxdoom.github.io/usage-monitor-for-claude/) · [ResetCast](https://deuxdoom.github.io/ResetCast/)
 
 </details>
 

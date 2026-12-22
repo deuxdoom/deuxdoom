@@ -8,10 +8,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/hero-compact.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.svg#still">
-  <source media="(max-width: 640px)" srcset="assets/hero-compact.svg">
-  <img src="assets/hero.svg" width="100%" alt="DEUXDOOM — 소프트웨어 개발. 데스크톱 애플리케이션, 자동화, 개발자 유틸리티.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/hero-compact-still.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png">
+  <source media="(max-width: 640px)" srcset="assets/hero-compact.png">
+  <img src="assets/hero.png" width="100%" alt="DEUXDOOM — 소프트웨어 개발. 데스크톱 애플리케이션, 자동화, 개발자 유틸리티.">
 </picture>
 
 <picture>
@@ -42,9 +42,9 @@ Windows 앱을 직접 설계하고 개발하며 배포와 유지보수까지 맡
 - [03 · PICVIUM](#user-content-picvium) — 사진 편집
 - [04 · FrameDoubler](#user-content-frame-doubler) — 프레임 생성
 - [05 · GamePadTester](#user-content-gamepad-tester) — 게임패드 테스트
-- [06 · SteamSlice](#user-content-steam-slice) — Steam 전시대
-- [07 · ShadowPlay Notifier](#user-content-shadowplay-notifier) — 녹화 상태
-- [08 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor) — 사용 한도
+- [06 · ShadowPlay Notifier](#user-content-shadowplay-notifier) — 녹화 상태
+- [07 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor) — 사용 한도
+- [08 · ResetCast](#user-content-reset-cast) — Codex 한도 리셋 알림
 
 </details>
 
@@ -153,34 +153,13 @@ Windows 앱을 직접 설계하고 개발하며 배포와 유지보수까지 맡
 
 <br clear="right">
 
-<a id="steam-slice"></a>
-
-### 06 · SteamSlice
-
-**Steam 창작마당 전시대에 이어지는 다섯 장의 GIF**
-
-<a href="https://github.com/deuxdoom/SteamSlice"><img align="right" width="396" src="assets/projects/06-steam-slice.png" alt="다섯 조각의 미리보기와 파일 크기를 보여 주는 SteamSlice"></a>
-
-동영상에서 구간을 고르거나 GIF를 엽니다. Steam 프로필 전시대의 칸 사이 간격 4px을 계산해 다섯 조각이 한 장면처럼 이어지게 만듭니다.
-
-- 폭 188px인 다섯 조각을 미리 보고 각각의 파일 크기를 확인합니다.
-- PC에서 GIF를 압축하고, 용량이 한도를 넘으면 색상 수와 프레임 수를 차례로 줄입니다.
-
-<b>기술</b>&nbsp; `Python` `PyQt6` `Gifsicle` `FFmpeg` `PyInstaller`<br>
-<b>배포</b>&nbsp; [오&#8288;픈&#8288;소&#8288;스 (GPL-3.0)](https://github.com/deuxdoom/SteamSlice#license) · 소&#8288;스&nbsp;공&#8288;개 · Windows&nbsp;10/11&nbsp;x64<br>
-<b>최신 버전</b>&nbsp; <a href="https://github.com/deuxdoom/SteamSlice/releases/latest"><img align="absmiddle" src="assets/generated/release-steam-slice.svg" alt="SteamSlice 최신 정식 릴리스"></a>
-
-<a href="https://github.com/deuxdoom/SteamSlice"><img width="88" src="assets/ui/btn-repository.svg" alt="저장소"></a> <a href="https://github.com/deuxdoom/SteamSlice/releases/latest"><img width="88" src="assets/ui/btn-download.svg" alt="다운로드"></a> <a href="https://deuxdoom.github.io/SteamSlice/"><img width="88" src="assets/ui/btn-website.svg" alt="웹사이트"></a>
-
-<br clear="right">
-
 <a id="shadowplay-notifier"></a>
 
-### 07 · ShadowPlay Notifier
+### 06 · ShadowPlay Notifier
 
 **보조 모니터에서 확인하는 녹화 상태**
 
-<a href="https://github.com/deuxdoom/Shadowplay-Notifier"><img align="right" width="396" src="assets/projects/07-shadowplay-notifier.png" alt="시계와 날씨, 재생 중인 곡을 표시하는 ShadowPlay Notifier 대기 화면"></a>
+<a href="https://github.com/deuxdoom/Shadowplay-Notifier"><img align="right" width="396" src="assets/projects/06-shadowplay-notifier.png" alt="시계와 날씨, 재생 중인 곡을 표시하는 ShadowPlay Notifier 대기 화면"></a>
 
 ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시간과 파일 크기, 디스크 여유 공간을 표시합니다.
 
@@ -197,11 +176,11 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 
 <a id="ai-agents-usage-monitor"></a>
 
-### 08 · AI Agents Usage Monitor
+### 07 · AI Agents Usage Monitor
 
 **Windows 트레이에서 확인하는 Claude·Codex 사용 한도**
 
-<a href="https://github.com/deuxdoom/usage-monitor-for-claude"><img align="right" width="396" src="assets/projects/08-ai-agents-usage-monitor.png" alt="AI Agents Usage Monitor의 상세 팝업과 한 줄 표시 모드"></a>
+<a href="https://github.com/deuxdoom/usage-monitor-for-claude"><img align="right" width="396" src="assets/projects/07-ai-agents-usage-monitor.png" alt="AI Agents Usage Monitor의 상세 팝업과 한 줄 표시 모드"></a>
 
 [Jens Duttke의 usage-monitor-for-claude](https://github.com/jens-duttke/usage-monitor-for-claude)를 포크해 Codex 지원, 시계 옆 한 줄 표시 모드, 파일을 검증하는 앱 내 업데이트를 추가했습니다.
 
@@ -216,6 +195,27 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 
 <br clear="right">
 
+<a id="reset-cast"></a>
+
+### 08 · ResetCast
+
+**레트로 TV로 보는 Codex 리셋 알림**
+
+<a href="https://github.com/deuxdoom/ResetCast"><img align="right" width="396" src="assets/projects/08-reset-cast.png" alt="리셋 예보와 카운트다운, 개인 한도 회복 등 ResetCast의 여섯 가지 TV 화면"></a>
+
+전체 리셋 공지가 떠도 내 한도는 그대로일 수 있습니다. ResetCast는 로컬 Codex CLI로 5시간 한도와 주간 한도를 다시 확인하고 실제로 사용량이 줄면 알려 줍니다.
+
+- 앞으로 24시간 안에 리셋될 확률과 공지된 리셋 시각까지 남은 시간을 확인할 수 있습니다.
+- TV를 트레이로 숨겨도 알림은 계속 받을 수 있습니다.
+
+<b>기술</b>&nbsp; `C#` `.NET Framework 4.8` `WinForms` `System.Drawing`<br>
+<b>배포</b>&nbsp; [오&#8288;픈&#8288;소&#8288;스 (MIT)](https://github.com/deuxdoom/ResetCast#license) · 소&#8288;스&nbsp;공&#8288;개 · Windows&nbsp;10&nbsp;1903+&nbsp;/&nbsp;11<br>
+<b>최신 버전</b>&nbsp; <a href="https://github.com/deuxdoom/ResetCast/releases/latest"><img align="absmiddle" src="assets/generated/release-reset-cast.svg" alt="ResetCast 최신 정식 릴리스"></a>
+
+<a href="https://github.com/deuxdoom/ResetCast"><img width="88" src="assets/ui/btn-repository.svg" alt="저장소"></a> <a href="https://github.com/deuxdoom/ResetCast/releases/latest"><img width="88" src="assets/ui/btn-download.svg" alt="다운로드"></a> <a href="https://deuxdoom.github.io/ResetCast/"><img width="88" src="assets/ui/btn-website.svg" alt="웹사이트"></a>
+
+<br clear="right">
+
 <sub>상표는 각 소유자에게 속합니다. 위 앱들은 독립적으로 개발했으며 해당 기업과 제휴하거나 승인을 받지 않았습니다.</sub>
 
 <a id="toolbox"></a>
@@ -224,11 +224,11 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 
 | 분야 | 기술과 적용 사례 |
 |:---|:---|
-| **데&#8288;스&#8288;크&#8288;톱&nbsp;UI** | Python · PyQt6 [01](#user-content-tver-downloader) [06](#user-content-steam-slice) · PySide6 [02](#user-content-chzzk-downloader) [05](#user-content-gamepad-tester) · Tkinter [07](#user-content-shadowplay-notifier) · pywebview [08](#user-content-ai-agents-usage-monitor) |
+| **데&#8288;스&#8288;크&#8288;톱&nbsp;UI** | Python · PyQt6 [01](#user-content-tver-downloader) · PySide6 [02](#user-content-chzzk-downloader) [05](#user-content-gamepad-tester) · Tkinter [06](#user-content-shadowplay-notifier) · pywebview [07](#user-content-ai-agents-usage-monitor) · WinForms [08](#user-content-reset-cast) |
 | **네&#8288;이&#8288;티&#8288;브&nbsp;코&#8288;드** | C++20 · Qt 6 / QML [04](#user-content-frame-doubler) · SDL3 / XInput / HID [05](#user-content-gamepad-tester) |
 | **이&#8288;미&#8288;지&nbsp;처&#8288;리** | C# · .NET 10 · Avalonia · Magick.NET · LibRaw · PDFium · Vulkan [03](#user-content-picvium) |
-| **영&#8288;상&nbsp;처&#8288;리** | FFmpeg [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) [04](#user-content-frame-doubler) [06](#user-content-steam-slice) · NVENC [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) · NVIDIA VFG / DLSS [04](#user-content-frame-doubler) |
-| **자&#8288;동&#8288;화** | [SteamSlice CLI](#user-content-steam-slice) · [사용량 알림과 이벤트 명령](#user-content-ai-agents-usage-monitor) · [프로필 자동 갱신](.github/workflows/refresh-data.yml) |
+| **영&#8288;상&nbsp;처&#8288;리** | FFmpeg [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) [04](#user-content-frame-doubler) · NVENC [01](#user-content-tver-downloader) [02](#user-content-chzzk-downloader) · NVIDIA VFG / DLSS [04](#user-content-frame-doubler) |
+| **자&#8288;동&#8288;화** | [Codex 한도 리셋 알림](#user-content-reset-cast) · [사용량 알림과 이벤트 명령](#user-content-ai-agents-usage-monitor) · [프로필 자동 갱신](.github/workflows/refresh-data.yml) |
 
 <a id="insights"></a>
 
@@ -247,10 +247,12 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 
 ## 최신 릴리스
 
-공개 프로젝트를 최근 배포 순으로 모았습니다. 오른쪽 위 번호는 대표작 순서입니다. 포크 중에는 별도로 배포하는 [08 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor)만 포함합니다.
+공개 프로젝트를 최근 배포 순으로 모았습니다. 오른쪽 위 번호는 대표작 순서입니다. 포크 중에는 별도로 배포하는 [07 · AI Agents Usage Monitor](#user-content-ai-agents-usage-monitor)만 포함합니다.
 
 <!-- releases:start -->
 
+<a href="https://github.com/deuxdoom/ChzzkDownloader/releases/latest"><img src="assets/generated/releases/chzzk-downloader.svg" width="276" alt="ChzzkDownloader: 최신 정식 릴리스 v1.0.12, 2026-12-22(UTC)"></a>
+<a href="https://github.com/deuxdoom/TVerDownloader/releases/latest"><img src="assets/generated/releases/tver-downloader.svg" width="276" alt="TVer Downloader: 최신 정식 릴리스 v4.5.6, 2026-12-22(UTC)"></a>
 <a href="https://github.com/deuxdoom/MDViewer/releases/latest"><img src="assets/generated/releases/mdviewer.svg" width="276" alt="MDViewer: 최신 정식 릴리스 v0.0.1, 2026-12-21(UTC)"></a>
 <a href="https://github.com/deuxdoom/ShellTidy/releases/latest"><img src="assets/generated/releases/shell-tidy.svg" width="276" alt="ShellTidy: 최신 정식 릴리스 v0.0.4, 2026-12-21(UTC)"></a>
 <a href="https://github.com/deuxdoom/FrameDoubler/releases/latest"><img src="assets/generated/releases/frame-doubler.svg" width="276" alt="FrameDoubler: 최신 정식 릴리스 v3.2.11, 2026-12-19(UTC)"></a>
@@ -260,9 +262,7 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 <a href="https://github.com/deuxdoom/SteamSlice/releases/latest"><img src="assets/generated/releases/steam-slice.svg" width="276" alt="SteamSlice: 최신 정식 릴리스 v1.1.0, 2026-12-13(UTC)"></a>
 <a href="https://github.com/deuxdoom/GamePadTester/releases/latest"><img src="assets/generated/releases/gamepad-tester.svg" width="276" alt="GamePadTester: 최신 정식 릴리스 v3.2.3, 2026-12-12(UTC)"></a>
 <a href="https://github.com/deuxdoom/usage-monitor-for-claude/releases/latest"><img src="assets/generated/releases/ai-agents-usage-monitor.svg" width="276" alt="AI Agents Usage Monitor: 최신 정식 릴리스 v3.9.1, 2026-12-11(UTC)"></a>
-<a href="https://github.com/deuxdoom/TVerDownloader/releases/latest"><img src="assets/generated/releases/tver-downloader.svg" width="276" alt="TVer Downloader: 최신 정식 릴리스 v4.5.5, 2026-12-08(UTC)"></a>
 <a href="https://github.com/deuxdoom/Shadowplay-Notifier/releases/latest"><img src="assets/generated/releases/shadowplay-notifier.svg" width="276" alt="ShadowPlay Notifier: 최신 정식 릴리스 v2.7.5, 2026-12-07(UTC)"></a>
-<a href="https://github.com/deuxdoom/ChzzkDownloader/releases/latest"><img src="assets/generated/releases/chzzk-downloader.svg" width="276" alt="ChzzkDownloader: 최신 정식 릴리스 v1.0.11, 2026-12-04(UTC)"></a>
 <a href="https://github.com/deuxdoom/PARANORMASIGHT-KR-Patch/releases/latest"><img src="assets/generated/releases/paranormasight-kr-patch.svg" width="276" alt="PARANORMASIGHT-KR-Patch: 최신 정식 릴리스 file23-v1.0.1, 2026-11-29(UTC)"></a>
 <a href="https://github.com/deuxdoom/APEXGIFMAKER/releases/latest"><img src="assets/generated/releases/apexgifmaker.svg" width="276" alt="APEX GIF MAKER: 최신 정식 릴리스 v3.2.0, 2026-11-18(UTC)"></a>
 <a href="https://github.com/deuxdoom/VideoBatchConverter/releases/latest"><img src="assets/generated/releases/video-batch-converter.svg" width="276" alt="VideoBatchConverter: 최신 정식 릴리스 v3.0.0, 2026-11-17(UTC)"></a>
@@ -313,7 +313,7 @@ ShadowPlay, AVerMedia Streaming Center, Veyra로 녹화하는 동안 경과 시�
 <details>
 <summary>프로젝트별 웹사이트</summary>
 
-[TVer Downloader](https://deuxdoom.github.io/TVerDownloader/) · [ChzzkDownloader](https://deuxdoom.github.io/ChzzkDownloader/) · [PICVIUM](https://deuxdoom.github.io/PICVIUM/) · [FrameDoubler](https://deuxdoom.github.io/FrameDoubler/) · [GamePadTester](https://deuxdoom.github.io/GamePadTester/) · [SteamSlice](https://deuxdoom.github.io/SteamSlice/) · [ShadowPlay Notifier](https://deuxdoom.github.io/Shadowplay-Notifier/) · [AI Agents Usage Monitor](https://deuxdoom.github.io/usage-monitor-for-claude/)
+[TVer Downloader](https://deuxdoom.github.io/TVerDownloader/) · [ChzzkDownloader](https://deuxdoom.github.io/ChzzkDownloader/) · [PICVIUM](https://deuxdoom.github.io/PICVIUM/) · [FrameDoubler](https://deuxdoom.github.io/FrameDoubler/) · [GamePadTester](https://deuxdoom.github.io/GamePadTester/) · [ShadowPlay Notifier](https://deuxdoom.github.io/Shadowplay-Notifier/) · [AI Agents Usage Monitor](https://deuxdoom.github.io/usage-monitor-for-claude/) · [ResetCast](https://deuxdoom.github.io/ResetCast/)
 
 </details>
 

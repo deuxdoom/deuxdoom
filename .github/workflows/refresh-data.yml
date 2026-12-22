@@ -92,14 +92,6 @@ jobs:
               },
               {
                 "no": "06",
-                "repo": "SteamSlice",
-                "name": "SteamSlice",
-                "slug": "steam-slice",
-                "accent": "#A78BFA",
-                "cover": ["assets/main-window.png"]
-              },
-              {
-                "no": "07",
                 "repo": "Shadowplay-Notifier",
                 "name": "ShadowPlay Notifier",
                 "slug": "shadowplay-notifier",
@@ -107,12 +99,20 @@ jobs:
                 "cover": ["assets/wallpaper.png"]
               },
               {
-                "no": "08",
+                "no": "07",
                 "repo": "usage-monitor-for-claude",
                 "name": "AI Agents Usage Monitor",
                 "slug": "ai-agents-usage-monitor",
                 "accent": "#F59E5B",
                 "cover": ["assets/images/screenshot.png", "assets/images/screenshot2.png"]
+              },
+              {
+                "no": "08",
+                "repo": "ResetCast",
+                "name": "ResetCast",
+                "slug": "reset-cast",
+                "accent": "#FFB23E",
+                "cover": ["brand/widget.png"]
               }
             ]
           }

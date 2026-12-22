@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="268" height="40" viewBox="0 0 268 40" role="img" aria-label="Latest stable release · ShellTidy v0.0.4">
-  <title>Latest stable release · ShellTidy v0.0.4</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="40" viewBox="0 0 268 40" role="img" aria-label="Latest stable release · ChzzkDownloader v1.0.12">
+  <title>Latest stable release · ChzzkDownloader v1.0.12</title>
   <rect x=".5" y=".5" width="267" height="31" rx="7" fill="#101E33" stroke="#304867"/>
   <path d="M15 12a4 4 0 1 0 0 8a4 4 0 1 0 0-8" fill="#63EBD7"/>
   <text x="26" y="20.4" fill="#74E9D6" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="700" letter-spacing="1">LATEST</text>
   <path d="M85 8v16" stroke="#34516A"/>
-  <text x="97" y="20.5" fill="#F3F8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">ShellTidy v0.0.4</text>
+  <text x="97" y="20.5" fill="#F3F8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" textLength="140" lengthAdjust="spacingAndGlyphs">ChzzkDownloader v1.0.12</text>
   <path d="M251 10v11m-5-5 5 5 5-5" stroke="#63EBD7" fill="none" stroke-width="1.6" stroke-linecap="round"/>
 </svg>
