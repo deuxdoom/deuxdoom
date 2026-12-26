@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="506" viewBox="0 0 846 506" role="img" id="still" aria-label="155 releases across 8 apps, 14,800 asset downloads as of 2026-12-25 UTC" data-as-of="2026-12-25">
-  <title>155 releases across 8 apps, 14,800 asset downloads as of 2026-12-25 UTC</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="506" viewBox="0 0 846 506" role="img" id="still" aria-label="155 releases across 8 apps, 14,858 asset downloads as of 2026-12-26 UTC" data-as-of="2026-12-26">
+  <title>155 releases across 8 apps, 14,858 asset downloads as of 2026-12-26 UTC</title>
   <style>
     .bar { transform-origin:0 302px; animation:grow .65s ease-out backwards }
     @keyframes grow { from { transform:scaleY(.25); opacity:.5 } }
@@ -7,11 +7,11 @@
   </style>
   <rect x=".75" y=".75" width="844.5" height="504.5" rx="16" fill="#0D182B" stroke="#263A54" stroke-width="1.5"/>
   <text x="30" y="31" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#72EAD6" font-weight="700">RELEASE ACTIVITY</text>
-  <text x="816" y="31" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="end">2026-12-25 UTC</text>
+  <text x="816" y="31" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#A6BBD1" font-weight="400" text-anchor="end">2026-12-26 UTC</text>
   <text x="30" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">155</text>
   <text x="30" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#A6BBD1" font-weight="400">Releases</text>
   <path d="M282 51v46" stroke="#304661"/>
-  <text x="292" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">14,800</text>
+  <text x="292" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">14,858</text>
   <text x="292" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#A6BBD1" font-weight="400">Downloads</text>
   <path d="M544 51v46" stroke="#304661"/>
   <text x="554" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" fill="#F2F7FF" font-weight="700">Feb 2013</text>
@@ -98,12 +98,12 @@
   <rect x="30" y="385" width="9" height="9" rx="2" fill="#65D6E6"/>
   <text x="48" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#65D6E6" font-weight="600">01</text>
   <text x="75" y="394" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">TVer Downloader</text>
-  <text x="402" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">5,448</text>
+  <text x="402" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">5,452</text>
   <path d="M444 375H816" stroke="#223650"/>
   <rect x="444" y="385" width="9" height="9" rx="2" fill="#47C9A2"/>
   <text x="462" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#47C9A2" font-weight="600">02</text>
   <text x="489" y="394" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">ChzzkDownloader</text>
-  <text x="816" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">1,912</text>
+  <text x="816" y="394" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">1,919</text>
   <path d="M30 404H402" stroke="#223650"/>
   <rect x="30" y="414" width="9" height="9" rx="2" fill="#00C8FF"/>
   <text x="48" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#00C8FF" font-weight="600">03</text>
@@ -113,7 +113,7 @@
   <rect x="444" y="414" width="9" height="9" rx="2" fill="#FF6B3D"/>
   <text x="462" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#FF6B3D" font-weight="600">04</text>
   <text x="489" y="423" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">FrameDoubler</text>
-  <text x="816" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">6,512</text>
+  <text x="816" y="423" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">6,557</text>
   <path d="M30 433H402" stroke="#223650"/>
   <rect x="30" y="443" width="9" height="9" rx="2" fill="#5B9DF5"/>
   <text x="48" y="452" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#5B9DF5" font-weight="600">05</text>
@@ -128,7 +128,7 @@
   <rect x="30" y="472" width="9" height="9" rx="2" fill="#F59E5B"/>
   <text x="48" y="481" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F59E5B" font-weight="600">07</text>
   <text x="75" y="481" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F2F7FF" font-weight="400">AI Agents Usage Monitor</text>
-  <text x="402" y="481" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">245</text>
+  <text x="402" y="481" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#72EAD6" font-weight="600" text-anchor="end">247</text>
   <path d="M444 462H816" stroke="#223650"/>
   <rect x="444" y="472" width="9" height="9" rx="2" fill="#FFB23E"/>
   <text x="462" y="481" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#FFB23E" font-weight="600">08</text>
