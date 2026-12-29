@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="596" viewBox="0 0 360 596" role="img" id="still" aria-label="156 releases across 8 apps, 16,177 asset downloads as of 2026-12-29 UTC" data-as-of="2026-12-29">
-  <title>156 releases across 8 apps, 16,177 asset downloads as of 2026-12-29 UTC</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="596" viewBox="0 0 360 596" role="img" id="still" aria-label="157 releases across 8 apps, 16,248 asset downloads as of 2026-12-29 UTC" data-as-of="2026-12-29">
+  <title>157 releases across 8 apps, 16,248 asset downloads as of 2026-12-29 UTC</title>
   <style>
     .bar { transform-origin:0 292px; animation:grow .65s ease-out backwards }
     @keyframes grow { from { transform:scaleY(.25); opacity:.5 } }
@@ -8,10 +8,10 @@
   <rect x=".75" y=".75" width="358.5" height="594.5" rx="16" fill="#0D182B" stroke="#263A54" stroke-width="1.5"/>
   <text x="18" y="31" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="700">RELEASE ACTIVITY</text>
   <text x="342" y="31" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A6BBD1" font-weight="400" text-anchor="end">2026-12-29 UTC</text>
-  <text x="18" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#F2F7FF" font-weight="700">156</text>
+  <text x="18" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#F2F7FF" font-weight="700">157</text>
   <text x="18" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A6BBD1" font-weight="400">Releases</text>
   <path d="M116 51v46" stroke="#304661"/>
-  <text x="126" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#F2F7FF" font-weight="700">16,177</text>
+  <text x="126" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#F2F7FF" font-weight="700">16,248</text>
   <text x="126" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A6BBD1" font-weight="400">Downloads</text>
   <path d="M224 51v46" stroke="#304661"/>
   <text x="234" y="73" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#F2F7FF" font-weight="700">Feb 2013</text>
@@ -24,7 +24,7 @@
   <path d="M18 208.67H342" stroke="#233753"/>
   <path d="M18 167.00H342" stroke="#233753"/>
   <g class="bar" style="animation-delay:0ms">
-  <rect x="23.80" y="288.09" width="15.39" height="3.91" fill="#65D6E6"/>
+  <rect x="23.80" y="288.21" width="15.39" height="3.79" fill="#65D6E6"/>
   </g>
   <text x="31.5" y="282" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">1</text>
   <text x="31.5" y="311" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A6BBD1" font-weight="400" text-anchor="middle">01</text>
@@ -47,62 +47,62 @@
   </g>
   <text x="193.5" y="311" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A6BBD1" font-weight="400" text-anchor="middle">07</text>
   <g class="bar" style="animation-delay:315ms">
-  <rect x="212.81" y="260.75" width="15.39" height="31.25" fill="#65D6E6"/>
-  <rect x="212.81" y="241.22" width="15.39" height="19.53" fill="#F59E5B"/>
+  <rect x="212.81" y="261.70" width="15.39" height="30.30" fill="#65D6E6"/>
+  <rect x="212.81" y="242.76" width="15.39" height="18.94" fill="#F59E5B"/>
   </g>
-  <text x="220.5" y="235" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">13</text>
+  <text x="220.5" y="237" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">13</text>
   <text x="220.5" y="311" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A6BBD1" font-weight="400" text-anchor="middle">08</text>
   <g class="bar" style="animation-delay:360ms">
-  <rect x="239.81" y="264.66" width="15.39" height="27.34" fill="#65D6E6"/>
-  <rect x="239.81" y="217.78" width="15.39" height="46.88" fill="#F2626B"/>
-  <rect x="239.81" y="174.81" width="15.39" height="42.97" fill="#F59E5B"/>
+  <rect x="239.81" y="265.48" width="15.39" height="26.52" fill="#65D6E6"/>
+  <rect x="239.81" y="220.03" width="15.39" height="45.45" fill="#F2626B"/>
+  <rect x="239.81" y="178.36" width="15.39" height="41.67" fill="#F59E5B"/>
   </g>
-  <text x="247.5" y="169" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">30</text>
+  <text x="247.5" y="172" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">30</text>
   <text x="247.5" y="311" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A6BBD1" font-weight="400" text-anchor="middle">09</text>
   <g class="bar" style="animation-delay:405ms">
-  <rect x="266.81" y="280.28" width="15.39" height="11.72" fill="#65D6E6"/>
-  <rect x="266.81" y="256.84" width="15.39" height="23.44" fill="#47C9A2"/>
-  <rect x="266.81" y="237.31" width="15.39" height="19.53" fill="#00C8FF"/>
-  <rect x="266.81" y="221.69" width="15.39" height="15.62" fill="#5B9DF5"/>
-  <rect x="266.81" y="213.88" width="15.39" height="7.81" fill="#F2626B"/>
-  <rect x="266.81" y="206.06" width="15.39" height="7.81" fill="#F59E5B"/>
+  <rect x="266.81" y="280.64" width="15.39" height="11.36" fill="#65D6E6"/>
+  <rect x="266.81" y="257.91" width="15.39" height="22.73" fill="#47C9A2"/>
+  <rect x="266.81" y="238.97" width="15.39" height="18.94" fill="#00C8FF"/>
+  <rect x="266.81" y="223.82" width="15.39" height="15.15" fill="#5B9DF5"/>
+  <rect x="266.81" y="216.24" width="15.39" height="7.58" fill="#F2626B"/>
+  <rect x="266.81" y="208.67" width="15.39" height="7.58" fill="#F59E5B"/>
   </g>
-  <text x="274.5" y="200" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">22</text>
+  <text x="274.5" y="203" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">22</text>
   <text x="274.5" y="311" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A6BBD1" font-weight="400" text-anchor="middle">10</text>
   <g class="bar" style="animation-delay:450ms">
-  <rect x="293.81" y="288.09" width="15.39" height="3.91" fill="#65D6E6"/>
-  <rect x="293.81" y="268.56" width="15.39" height="19.53" fill="#47C9A2"/>
-  <rect x="293.81" y="264.66" width="15.39" height="3.91" fill="#00C8FF"/>
-  <rect x="293.81" y="209.97" width="15.39" height="54.69" fill="#FF6B3D"/>
-  <rect x="293.81" y="206.06" width="15.39" height="3.91" fill="#5B9DF5"/>
-  <rect x="293.81" y="198.25" width="15.39" height="7.81" fill="#F2626B"/>
-  <rect x="293.81" y="194.34" width="15.39" height="3.91" fill="#F59E5B"/>
+  <rect x="293.81" y="288.21" width="15.39" height="3.79" fill="#65D6E6"/>
+  <rect x="293.81" y="269.27" width="15.39" height="18.94" fill="#47C9A2"/>
+  <rect x="293.81" y="265.48" width="15.39" height="3.79" fill="#00C8FF"/>
+  <rect x="293.81" y="212.45" width="15.39" height="53.03" fill="#FF6B3D"/>
+  <rect x="293.81" y="208.67" width="15.39" height="3.79" fill="#5B9DF5"/>
+  <rect x="293.81" y="201.09" width="15.39" height="7.58" fill="#F2626B"/>
+  <rect x="293.81" y="197.30" width="15.39" height="3.79" fill="#F59E5B"/>
   </g>
-  <text x="301.5" y="188" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">25</text>
+  <text x="301.5" y="191" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">25</text>
   <text x="301.5" y="311" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A6BBD1" font-weight="400" text-anchor="middle">11</text>
   <g class="bar" style="animation-delay:495ms">
-  <rect x="320.81" y="280.28" width="15.39" height="11.72" fill="#65D6E6"/>
-  <rect x="320.81" y="272.47" width="15.39" height="7.81" fill="#47C9A2"/>
-  <rect x="320.81" y="260.75" width="15.39" height="11.72" fill="#00C8FF"/>
-  <rect x="320.81" y="186.53" width="15.39" height="74.22" fill="#FF6B3D"/>
-  <rect x="320.81" y="182.62" width="15.39" height="3.91" fill="#5B9DF5"/>
-  <rect x="320.81" y="178.72" width="15.39" height="3.91" fill="#F2626B"/>
-  <rect x="320.81" y="174.81" width="15.39" height="3.91" fill="#F59E5B"/>
-  <rect x="320.81" y="167.00" width="15.39" height="7.81" fill="#FFB23E"/>
+  <rect x="320.81" y="280.64" width="15.39" height="11.36" fill="#65D6E6"/>
+  <rect x="320.81" y="273.06" width="15.39" height="7.58" fill="#47C9A2"/>
+  <rect x="320.81" y="261.70" width="15.39" height="11.36" fill="#00C8FF"/>
+  <rect x="320.81" y="189.73" width="15.39" height="71.97" fill="#FF6B3D"/>
+  <rect x="320.81" y="185.94" width="15.39" height="3.79" fill="#5B9DF5"/>
+  <rect x="320.81" y="182.15" width="15.39" height="3.79" fill="#F2626B"/>
+  <rect x="320.81" y="178.36" width="15.39" height="3.79" fill="#F59E5B"/>
+  <rect x="320.81" y="167.00" width="15.39" height="11.36" fill="#FFB23E"/>
   </g>
-  <text x="328.5" y="161" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">32</text>
+  <text x="328.5" y="161" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F2F7FF" font-weight="600" text-anchor="middle">33</text>
   <text x="328.5" y="311" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A6BBD1" font-weight="400" text-anchor="middle">12</text>
   <text x="18" y="351" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#F2F7FF" font-weight="600">Release asset downloads by project</text>
   <path d="M18 365H342" stroke="#223650"/>
   <rect x="18" y="375" width="9" height="9" rx="2" fill="#65D6E6"/>
   <text x="36" y="384" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#65D6E6" font-weight="600">01</text>
   <text x="63" y="384" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#F2F7FF" font-weight="400">TVer Downloader</text>
-  <text x="342" y="384" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="600" text-anchor="end">5,544</text>
+  <text x="342" y="384" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="600" text-anchor="end">5,556</text>
   <path d="M18 392H342" stroke="#223650"/>
   <rect x="18" y="402" width="9" height="9" rx="2" fill="#47C9A2"/>
   <text x="36" y="411" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#47C9A2" font-weight="600">02</text>
   <text x="63" y="411" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#F2F7FF" font-weight="400">ChzzkDownloader</text>
-  <text x="342" y="411" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="600" text-anchor="end">2,158</text>
+  <text x="342" y="411" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="600" text-anchor="end">2,168</text>
   <path d="M18 419H342" stroke="#223650"/>
   <rect x="18" y="429" width="9" height="9" rx="2" fill="#00C8FF"/>
   <text x="36" y="438" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#00C8FF" font-weight="600">03</text>
@@ -112,7 +112,7 @@
   <rect x="18" y="456" width="9" height="9" rx="2" fill="#FF6B3D"/>
   <text x="36" y="465" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#FF6B3D" font-weight="600">04</text>
   <text x="63" y="465" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#F2F7FF" font-weight="400">FrameDoubler</text>
-  <text x="342" y="465" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="600" text-anchor="end">7,535</text>
+  <text x="342" y="465" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="600" text-anchor="end">7,577</text>
   <path d="M18 473H342" stroke="#223650"/>
   <rect x="18" y="483" width="9" height="9" rx="2" fill="#5B9DF5"/>
   <text x="36" y="492" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#5B9DF5" font-weight="600">05</text>
@@ -127,10 +127,10 @@
   <rect x="18" y="537" width="9" height="9" rx="2" fill="#F59E5B"/>
   <text x="36" y="546" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F59E5B" font-weight="600">07</text>
   <text x="63" y="546" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#F2F7FF" font-weight="400">AI Agents Usage Monitor</text>
-  <text x="342" y="546" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="600" text-anchor="end">247</text>
+  <text x="342" y="546" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="600" text-anchor="end">248</text>
   <path d="M18 554H342" stroke="#223650"/>
   <rect x="18" y="564" width="9" height="9" rx="2" fill="#FFB23E"/>
   <text x="36" y="573" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#FFB23E" font-weight="600">08</text>
   <text x="63" y="573" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#F2F7FF" font-weight="400">ResetCast</text>
-  <text x="342" y="573" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="600" text-anchor="end">21</text>
+  <text x="342" y="573" font-family="'Cascadia Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#72EAD6" font-weight="600" text-anchor="end">27</text>
 </svg>
